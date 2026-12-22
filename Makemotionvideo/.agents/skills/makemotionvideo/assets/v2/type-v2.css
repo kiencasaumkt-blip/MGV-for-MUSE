@@ -1,0 +1,8 @@
+@font-face{font-family:ManropeV2;src:url("fonts/Manrope.ttf") format("truetype");font-weight:200 800;font-style:normal;font-display:block}
+@font-face{font-family:NewsV2;src:url("fonts/Newsreader-Italic.ttf") format("truetype");font-weight:200 800;font-style:italic;font-display:block}
+@font-face{font-family:BarlowV2;src:url("fonts/BarlowCondensed-Bold.ttf") format("truetype");font-weight:700;font-style:normal;font-display:block}
+.v2{font-family:ManropeV2,sans-serif;font-synthesis:none;line-height:1.16;letter-spacing:-.025em}
+.v2 .lead{font:500 52px/1.24 ManropeV2;letter-spacing:-.02em}
+.v2 .display{font:700 148px/1.1 BarlowV2;letter-spacing:-.012em}
+.v2 .accent{font:italic 520 134px/1.16 NewsV2;letter-spacing:-.038em;font-optical-sizing:auto}
+.v2 .word{display:inline-block;white-space:nowrap;transform-origin:50% 70%}

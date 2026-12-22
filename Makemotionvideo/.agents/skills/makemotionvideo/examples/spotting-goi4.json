@@ -1,0 +1,103 @@
+{
+  "music": false,
+  "auto_text": false,
+  "hook": {
+    "frame": 3,
+    "role": "tech",
+    "why": "Chân dung bị xử lý lỗi ngay câu hỏi mở",
+    "id": "Q187"
+  },
+  "events": [
+    {
+      "frame": 50,
+      "role": "warning",
+      "why": "Lộ lỗi khuôn mặt",
+      "id": "Q017",
+      "db": -12
+    },
+    {
+      "frame": 102,
+      "role": "type",
+      "why": "Tay ấn bàn phím"
+    },
+    {
+      "frame": 204,
+      "role": "touch",
+      "why": "Mở công cụ",
+      "id": "Q186"
+    },
+    {
+      "frame": 262,
+      "role": "proof",
+      "why": "Xác nhận người gốc"
+    },
+    {
+      "frame": 342,
+      "role": "offer",
+      "why": "Khóa quy tắc một thay đổi",
+      "id": "Q047"
+    },
+    {
+      "frame": 391,
+      "role": "move",
+      "why": "Nền trượt",
+      "id": "Q025"
+    },
+    {
+      "frame": 416,
+      "role": "proof",
+      "why": "Xác nhận giữ khuôn mặt"
+    },
+    {
+      "frame": 478,
+      "role": "move",
+      "why": "Đổi áo",
+      "id": "Q028"
+    },
+    {
+      "frame": 534,
+      "role": "proof",
+      "why": "Kiểm tra danh tính"
+    },
+    {
+      "frame": 589,
+      "role": "reveal",
+      "why": "Bật sáng đèn"
+    },
+    {
+      "frame": 756,
+      "role": "offer",
+      "why": "Gói sản phẩm",
+      "id": "Q193"
+    },
+    {
+      "frame": 793,
+      "role": "offer",
+      "why": "Ấn con số dung lượng",
+      "id": "Q238"
+    },
+    {
+      "frame": 846,
+      "role": "material",
+      "why": "Cốc chạm bàn, nhấn giá",
+      "id": "Q068"
+    },
+    {
+      "frame": 880,
+      "role": "proof",
+      "why": "Mốc sử dụng"
+    },
+    {
+      "frame": 966,
+      "role": "call",
+      "why": "Nút nhắn tin"
+    },
+    {
+      "frame": 984,
+      "role": "beat",
+      "why": "Nhãn gói hiện",
+      "id": "Q122",
+      "db": -15
+    }
+  ]
+}

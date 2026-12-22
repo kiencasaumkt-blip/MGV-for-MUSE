@@ -1,0 +1,42 @@
+{
+  "language": "vi",
+  "lines": [
+    {
+      "id": "01",
+      "direction": "Ngạc nhiên nhẹ rồi hạ giọng, nhấn chữ mất",
+      "tts": "[question-oh] Bạn vừa mở điện thoại… rồi quên mất định làm gì?",
+      "caption": "Định làm gì?",
+      "stress": "quên mất",
+      "speed": 1.06,
+      "after_ms": 140
+    },
+    {
+      "id": "02",
+      "direction": "Dứt khoát, nói sát nhịp chuyển cảnh",
+      "tts": "Thử một việc nhỏ thôi.",
+      "caption": "Một việc thôi.",
+      "stress": "một việc",
+      "speed": 1.03,
+      "after_ms": 80
+    },
+    {
+      "id": "03",
+      "direction": "Chậm lại để người xem làm theo",
+      "tts": "Trước khi mở khóa, nói ra tên việc bạn định làm.",
+      "caption": "Gọi tên việc đó.",
+      "stress": "nói ra",
+      "speed": 0.99,
+      "after_ms": 170
+    },
+    {
+      "id": "04",
+      "direction": "Ấm, hạ giọng ở chữ cất",
+      "tts": "Trả lời tin nhắn. Xong, cất máy.",
+      "caption": "Xong, cất máy.",
+      "stress": "cất máy",
+      "speed": 0.96,
+      "after_ms": 360
+    }
+  ],
+  "profile": "male"
+}

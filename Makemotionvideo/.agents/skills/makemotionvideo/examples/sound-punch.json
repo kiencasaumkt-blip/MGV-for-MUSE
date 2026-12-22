@@ -1,0 +1,10 @@
+{
+  "music": false,
+  "auto_text": true,
+  "hook": {
+    "role": "bright",
+    "frame": 2,
+    "why": "Nhấn khoảnh khắc chủ thể vào hình. Sửa theo nội dung thật."
+  },
+  "events": []
+}

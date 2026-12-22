@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><link rel="stylesheet" href="type-depth.css">
+<style>@font-face{font-family:Hero;src:url('./fonts/BarlowCondensed-Bold.ttf')}body{margin:0;overflow:hidden;font-family:Hero,sans-serif}canvas{width:1080px;height:1920px}.mgv-title{top:10%;font-size:123px}</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script></head>
+<body><canvas id="stage"></canvas><h1 class="mgv-title ink"><span class="small">Đổi góc máy</span>ĐỔI CẢNH.</h1>
+<script type="module">
+import {studio,ease} from './cinema.mjs';
+const rig=studio(document.querySelector('#stage'),{paper:0xe6e0d7,dof:true});
+const {pivot}=await rig.hero('./assets/hero.glb',2.55);
+const title=document.querySelector('h1');
+window.__seekToFrame=(frame,textFrame)=>{
+ const u=Math.min(1,frame/59), reveal=ease(textFrame/10);
+ pivot.rotation.y=-.32+.3*u;
+ title.style.transform='translateY('+(1-reveal)*30+'px)';
+ title.style.filter='blur('+(1-reveal)*8+'px)';title.style.opacity=.35+.65*reveal;
+ rig.shoot(u,{eye:[1.2,1.1,3.0],look:[0,.77,0],fov:34},{eye:[-.32,.72,5.6],look:[0,.36,0],fov:36},
+ {arc:[.26,.15,-.22],focusA:[0,.74,.18],focusB:[0,.70,.1],aperture:.0008});
+};
+window.__seekToFrame(0,0);window.__v2Ready=true;
+</script></body></html>

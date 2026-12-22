@@ -1,0 +1,592 @@
+{
+  "fps": 30,
+  "duration_sec": 12.0,
+  "total_frames": 360,
+  "voice_file": "audio/voice_master_48k.wav",
+  "phrases": [
+    {
+      "id": "p1",
+      "text": "Muốn dựng phim hay hơn?",
+      "heard": "Mồn dựng phim hay hôn!",
+      "stress_word": "hay hơn",
+      "start_sec": 0.06,
+      "end_sec": 1.136,
+      "start_frame": 2,
+      "end_frame": 34,
+      "stress_frame": 20,
+      "words": [
+        {
+          "word": "Mồn",
+          "start": 0.06,
+          "end": 0.28,
+          "start_frame": 2,
+          "end_frame": 8
+        },
+        {
+          "word": "dựng",
+          "start": 0.28,
+          "end": 0.46,
+          "start_frame": 8,
+          "end_frame": 14
+        },
+        {
+          "word": "phim",
+          "start": 0.46,
+          "end": 0.66,
+          "start_frame": 14,
+          "end_frame": 20
+        },
+        {
+          "word": "hay",
+          "start": 0.66,
+          "end": 0.8,
+          "start_frame": 20,
+          "end_frame": 24
+        },
+        {
+          "word": "hôn!",
+          "start": 0.8,
+          "end": 0.98,
+          "start_frame": 24,
+          "end_frame": 29
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "text": "Đừng vội học thêm hiệu ứng.",
+      "heard": "Đừng vội học thêm hiệu ứng.",
+      "stress_word": "hiệu ứng",
+      "start_sec": 1.44,
+      "end_sec": 2.729,
+      "start_frame": 43,
+      "end_frame": 82,
+      "stress_frame": 67,
+      "words": [
+        {
+          "word": "Đừng",
+          "start": 1.44,
+          "end": 1.62,
+          "start_frame": 43,
+          "end_frame": 49
+        },
+        {
+          "word": "vội",
+          "start": 1.62,
+          "end": 1.8,
+          "start_frame": 49,
+          "end_frame": 54
+        },
+        {
+          "word": "học",
+          "start": 1.8,
+          "end": 1.98,
+          "start_frame": 54,
+          "end_frame": 59
+        },
+        {
+          "word": "thêm",
+          "start": 1.98,
+          "end": 2.24,
+          "start_frame": 59,
+          "end_frame": 67
+        },
+        {
+          "word": "hiệu",
+          "start": 2.24,
+          "end": 2.42,
+          "start_frame": 67,
+          "end_frame": 73
+        },
+        {
+          "word": "ứng.",
+          "start": 2.42,
+          "end": 2.62,
+          "start_frame": 73,
+          "end_frame": 79
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "text": "Hãy xem cách một cảnh phim dẫn mắt bạn.",
+      "heard": "Hãy xem cách một cảnh phim dẫn mắt mà.",
+      "stress_word": "dẫn mắt",
+      "start_sec": 3.55,
+      "end_sec": 5.148,
+      "start_frame": 106,
+      "end_frame": 154,
+      "stress_frame": 138,
+      "words": [
+        {
+          "word": "Hãy",
+          "start": 3.55,
+          "end": 3.69,
+          "start_frame": 106,
+          "end_frame": 111
+        },
+        {
+          "word": "xem",
+          "start": 3.69,
+          "end": 3.81,
+          "start_frame": 111,
+          "end_frame": 114
+        },
+        {
+          "word": "cách",
+          "start": 3.81,
+          "end": 3.97,
+          "start_frame": 114,
+          "end_frame": 119
+        },
+        {
+          "word": "một",
+          "start": 3.97,
+          "end": 4.15,
+          "start_frame": 119,
+          "end_frame": 125
+        },
+        {
+          "word": "cảnh",
+          "start": 4.15,
+          "end": 4.41,
+          "start_frame": 125,
+          "end_frame": 132
+        },
+        {
+          "word": "phim",
+          "start": 4.41,
+          "end": 4.61,
+          "start_frame": 132,
+          "end_frame": 138
+        },
+        {
+          "word": "dẫn",
+          "start": 4.61,
+          "end": 4.79,
+          "start_frame": 138,
+          "end_frame": 144
+        },
+        {
+          "word": "mắt",
+          "start": 4.79,
+          "end": 4.97,
+          "start_frame": 144,
+          "end_frame": 149
+        },
+        {
+          "word": "mà.",
+          "start": 4.97,
+          "end": 5.11,
+          "start_frame": 149,
+          "end_frame": 153
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "text": "Tua lại.",
+      "heard": "tui là...",
+      "stress_word": "Tua lại",
+      "start_sec": 6.1,
+      "end_sec": 6.547,
+      "start_frame": 183,
+      "end_frame": 196,
+      "stress_frame": 191,
+      "words": [
+        {
+          "word": "tui",
+          "start": 6.1,
+          "end": 6.3,
+          "start_frame": 183,
+          "end_frame": 189
+        },
+        {
+          "word": "là...",
+          "start": 6.3,
+          "end": 6.52,
+          "start_frame": 189,
+          "end_frame": 196
+        }
+      ]
+    },
+    {
+      "id": "p5",
+      "text": "Tìm đúng khoảnh khắc chuyển cảnh.",
+      "heard": "tìm đúng khoảnh khắc chuyển cảnh.",
+      "stress_word": "chuyển cảnh",
+      "start_sec": 6.95,
+      "end_sec": 8.476,
+      "start_frame": 208,
+      "end_frame": 254,
+      "stress_frame": 238,
+      "words": [
+        {
+          "word": "tìm",
+          "start": 6.95,
+          "end": 7.39,
+          "start_frame": 208,
+          "end_frame": 222
+        },
+        {
+          "word": "đúng",
+          "start": 7.39,
+          "end": 7.53,
+          "start_frame": 222,
+          "end_frame": 226
+        },
+        {
+          "word": "khoảnh",
+          "start": 7.53,
+          "end": 7.77,
+          "start_frame": 226,
+          "end_frame": 233
+        },
+        {
+          "word": "khắc",
+          "start": 7.77,
+          "end": 7.95,
+          "start_frame": 233,
+          "end_frame": 238
+        },
+        {
+          "word": "chuyển",
+          "start": 7.95,
+          "end": 8.21,
+          "start_frame": 238,
+          "end_frame": 246
+        },
+        {
+          "word": "cảnh.",
+          "start": 8.21,
+          "end": 8.45,
+          "start_frame": 246,
+          "end_frame": 253
+        }
+      ]
+    },
+    {
+      "id": "p6",
+      "text": "Rồi thử kể câu chuyện của chính mình.",
+      "heard": "Rồi thử kể câu chuyện của chính lính.",
+      "stress_word": "chính mình",
+      "start_sec": 9.25,
+      "end_sec": 10.805,
+      "start_frame": 278,
+      "end_frame": 324,
+      "stress_frame": 309,
+      "words": [
+        {
+          "word": "Rồi",
+          "start": 9.25,
+          "end": 9.49,
+          "start_frame": 278,
+          "end_frame": 285
+        },
+        {
+          "word": "thử",
+          "start": 9.49,
+          "end": 9.65,
+          "start_frame": 285,
+          "end_frame": 290
+        },
+        {
+          "word": "kể",
+          "start": 9.65,
+          "end": 9.85,
+          "start_frame": 290,
+          "end_frame": 296
+        },
+        {
+          "word": "câu",
+          "start": 9.85,
+          "end": 10.05,
+          "start_frame": 296,
+          "end_frame": 302
+        },
+        {
+          "word": "chuyện",
+          "start": 10.05,
+          "end": 10.23,
+          "start_frame": 302,
+          "end_frame": 307
+        },
+        {
+          "word": "của",
+          "start": 10.23,
+          "end": 10.31,
+          "start_frame": 307,
+          "end_frame": 309
+        },
+        {
+          "word": "chính",
+          "start": 10.31,
+          "end": 10.49,
+          "start_frame": 309,
+          "end_frame": 315
+        },
+        {
+          "word": "lính.",
+          "start": 10.49,
+          "end": 10.77,
+          "start_frame": 315,
+          "end_frame": 323
+        }
+      ]
+    }
+  ],
+  "all_words": [
+    {
+      "word": "Mồn",
+      "start": 0.06,
+      "end": 0.28,
+      "start_frame": 2,
+      "end_frame": 8
+    },
+    {
+      "word": "dựng",
+      "start": 0.28,
+      "end": 0.46,
+      "start_frame": 8,
+      "end_frame": 14
+    },
+    {
+      "word": "phim",
+      "start": 0.46,
+      "end": 0.66,
+      "start_frame": 14,
+      "end_frame": 20
+    },
+    {
+      "word": "hay",
+      "start": 0.66,
+      "end": 0.8,
+      "start_frame": 20,
+      "end_frame": 24
+    },
+    {
+      "word": "hôn!",
+      "start": 0.8,
+      "end": 0.98,
+      "start_frame": 24,
+      "end_frame": 29
+    },
+    {
+      "word": "Đừng",
+      "start": 1.44,
+      "end": 1.62,
+      "start_frame": 43,
+      "end_frame": 49
+    },
+    {
+      "word": "vội",
+      "start": 1.62,
+      "end": 1.8,
+      "start_frame": 49,
+      "end_frame": 54
+    },
+    {
+      "word": "học",
+      "start": 1.8,
+      "end": 1.98,
+      "start_frame": 54,
+      "end_frame": 59
+    },
+    {
+      "word": "thêm",
+      "start": 1.98,
+      "end": 2.24,
+      "start_frame": 59,
+      "end_frame": 67
+    },
+    {
+      "word": "hiệu",
+      "start": 2.24,
+      "end": 2.42,
+      "start_frame": 67,
+      "end_frame": 73
+    },
+    {
+      "word": "ứng.",
+      "start": 2.42,
+      "end": 2.62,
+      "start_frame": 73,
+      "end_frame": 79
+    },
+    {
+      "word": "Hãy",
+      "start": 3.55,
+      "end": 3.69,
+      "start_frame": 106,
+      "end_frame": 111
+    },
+    {
+      "word": "xem",
+      "start": 3.69,
+      "end": 3.81,
+      "start_frame": 111,
+      "end_frame": 114
+    },
+    {
+      "word": "cách",
+      "start": 3.81,
+      "end": 3.97,
+      "start_frame": 114,
+      "end_frame": 119
+    },
+    {
+      "word": "một",
+      "start": 3.97,
+      "end": 4.15,
+      "start_frame": 119,
+      "end_frame": 125
+    },
+    {
+      "word": "cảnh",
+      "start": 4.15,
+      "end": 4.41,
+      "start_frame": 125,
+      "end_frame": 132
+    },
+    {
+      "word": "phim",
+      "start": 4.41,
+      "end": 4.61,
+      "start_frame": 132,
+      "end_frame": 138
+    },
+    {
+      "word": "dẫn",
+      "start": 4.61,
+      "end": 4.79,
+      "start_frame": 138,
+      "end_frame": 144
+    },
+    {
+      "word": "mắt",
+      "start": 4.79,
+      "end": 4.97,
+      "start_frame": 144,
+      "end_frame": 149
+    },
+    {
+      "word": "mà.",
+      "start": 4.97,
+      "end": 5.11,
+      "start_frame": 149,
+      "end_frame": 153
+    },
+    {
+      "word": "tui",
+      "start": 6.1,
+      "end": 6.3,
+      "start_frame": 183,
+      "end_frame": 189
+    },
+    {
+      "word": "là...",
+      "start": 6.3,
+      "end": 6.52,
+      "start_frame": 189,
+      "end_frame": 196
+    },
+    {
+      "word": "tìm",
+      "start": 6.95,
+      "end": 7.39,
+      "start_frame": 208,
+      "end_frame": 222
+    },
+    {
+      "word": "đúng",
+      "start": 7.39,
+      "end": 7.53,
+      "start_frame": 222,
+      "end_frame": 226
+    },
+    {
+      "word": "khoảnh",
+      "start": 7.53,
+      "end": 7.77,
+      "start_frame": 226,
+      "end_frame": 233
+    },
+    {
+      "word": "khắc",
+      "start": 7.77,
+      "end": 7.95,
+      "start_frame": 233,
+      "end_frame": 238
+    },
+    {
+      "word": "chuyển",
+      "start": 7.95,
+      "end": 8.21,
+      "start_frame": 238,
+      "end_frame": 246
+    },
+    {
+      "word": "cảnh.",
+      "start": 8.21,
+      "end": 8.45,
+      "start_frame": 246,
+      "end_frame": 253
+    },
+    {
+      "word": "Rồi",
+      "start": 9.25,
+      "end": 9.49,
+      "start_frame": 278,
+      "end_frame": 285
+    },
+    {
+      "word": "thử",
+      "start": 9.49,
+      "end": 9.65,
+      "start_frame": 285,
+      "end_frame": 290
+    },
+    {
+      "word": "kể",
+      "start": 9.65,
+      "end": 9.85,
+      "start_frame": 290,
+      "end_frame": 296
+    },
+    {
+      "word": "câu",
+      "start": 9.85,
+      "end": 10.05,
+      "start_frame": 296,
+      "end_frame": 302
+    },
+    {
+      "word": "chuyện",
+      "start": 10.05,
+      "end": 10.23,
+      "start_frame": 302,
+      "end_frame": 307
+    },
+    {
+      "word": "của",
+      "start": 10.23,
+      "end": 10.31,
+      "start_frame": 307,
+      "end_frame": 309
+    },
+    {
+      "word": "chính",
+      "start": 10.31,
+      "end": 10.49,
+      "start_frame": 309,
+      "end_frame": 315
+    },
+    {
+      "word": "lính.",
+      "start": 10.49,
+      "end": 10.77,
+      "start_frame": 315,
+      "end_frame": 323
+    }
+  ]
+}

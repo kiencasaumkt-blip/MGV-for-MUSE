@@ -1,0 +1,91 @@
+{
+  "music": false,
+  "action_gain_db": 5,
+  "text_gain_db": 0,
+  "events": [
+    {
+      "file": "kit/pop.ogg",
+      "frame": 1,
+      "db": -18
+    },
+    {
+      "file": "glitch/kenney-interface-glitch-002.ogg",
+      "frame": 36,
+      "db": -18
+    },
+    {
+      "file": "transition/fs-786514-swoosh-v2.ogg",
+      "frame": 68,
+      "offset_ms": 90,
+      "db": -20
+    },
+    {
+      "file": "impact/kenney-impact-impactsoft-heavy-000.ogg",
+      "frame": 119,
+      "db": -19
+    },
+    {
+      "file": "click/kenney-interface-toggle-001.ogg",
+      "frame": 164,
+      "db": -17
+    },
+    {
+      "file": "whoosh/fs-127197-fast-simple-chop-5-aif.ogg",
+      "frame": 202,
+      "offset_ms": 80,
+      "db": -20
+    },
+    {
+      "file": "click/kenney-interface-click-001.ogg",
+      "frame": 233,
+      "db": -17
+    },
+    {
+      "file": "transition/fs-786514-swoosh-v2.ogg",
+      "frame": 287,
+      "offset_ms": 60,
+      "db": -20
+    },
+    {
+      "file": "ding/fs-571513-soft-notifications-bell-ding-d.ogg",
+      "frame": 337,
+      "db": -20
+    },
+    {
+      "file": "transition/fs-816262-broomstick-whoosh-3-quiet-okm1.ogg",
+      "frame": 360,
+      "offset_ms": 80,
+      "db": -20
+    },
+    {
+      "file": "click/kenney-interface-click-001.ogg",
+      "frame": 432,
+      "db": -17
+    },
+    {
+      "file": "pop/fs-467951-ui-button-click.ogg",
+      "frame": 445,
+      "db": -17
+    },
+    {
+      "file": "impact/kenney-impact-impactsoft-heavy-000.ogg",
+      "frame": 470,
+      "db": -18
+    },
+    {
+      "file": "click/kenney-interface-select-001.ogg",
+      "frame": 518,
+      "db": -17
+    },
+    {
+      "file": "impact/kenney-impact-impactsoft-heavy-000.ogg",
+      "frame": 557,
+      "db": -19
+    },
+    {
+      "file": "ding/kenney-interface-confirmation-001.ogg",
+      "frame": 596,
+      "db": -17
+    }
+  ]
+}

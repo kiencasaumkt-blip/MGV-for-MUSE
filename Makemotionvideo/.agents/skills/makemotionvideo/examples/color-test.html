@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="vi">
+<head><meta charset="utf-8">
+<style>
+@font-face{font-family:Main;src:url('./fonts/Manrope.ttf')}
+@font-face{font-family:Tall;src:url('./fonts/BarlowCondensed-Bold.ttf')}
+body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#102d3b}
+#photo{position:absolute;inset:0}
+h1{margin:0;position:absolute;left:80px;top:184px;max-width:880px;line-height:.98;color:#fff8ec;font:146px/1 Tall,sans-serif;letter-spacing:-.025em;text-shadow:0 3px 4px #0b102468,0 15px 34px #100c22aa}
+em{font-style:normal}
+.intro{font:700 50px/1.4 Main,sans-serif;letter-spacing:-.02em}
+.hot{color:#ffb572}
+</style></head>
+<body><div id="photo"></div><h1 id="headline"></h1><h1 id="next"></h1>
+<script type="module">
+import {photo4} from './photo4.mjs';
+import {words4} from './words4.mjs';
+const layers=await photo4(document.querySelector('#photo'),{subject:'./assets/subject.png',background:'./assets/place.jpg',height:.72,subjectX:.57,subjectY:1.02,palette:'lagoon',crop:[.6,.4]});
+const title=words4(document.querySelector('#headline'),[
+ {id:'one',text:'Đổi mỗi cái nền…',at:0,out:43,mode:'ting',className:'intro',block:true},
+ {id:'two',text:'SAO',at:10,out:43},
+ {id:'three',text:'MẶT',at:17,out:43,className:'hot'},
+ {id:'four',text:'LẠI KHÁC?',at:25,out:43,block:true},
+]);
+const second=words4(document.querySelector('#next'),[
+ {id:'five',text:'NHÌN KỸ',at:46,out:89,block:true},
+ {id:'six',text:'ĐÔI MẮT!',at:55,out:89,block:true,className:'hot'}
+]);
+await document.fonts.ready;
+window.__seekToFrame=(f,tf)=>{layers.draw(f/89);title(tf);second(tf)};
+window.__seekToFrame(0,0);window.__v2Ready=true;
+</script></body></html>

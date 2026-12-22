@@ -1,0 +1,14 @@
+---
+name: mgv-tiktok-music
+description: Chọn một bài remix Việt, remix Trung hoặc phonk phù hợp ngay trên TikTok, cân với voice và SFX rồi lưu trạng thái.
+---
+
+# Nhạc cho B6
+
+Chỉ áp dụng cho ca đăng sau khi đã có MP4 sạch từ Drive. Dùng tài khoản và thị trường đích. Trước khi gửi, vào Thêm âm thanh trên giao diện TikTok đang dùng. Nếu Studio web không có công cụ, dùng trình biên tập TikTok chính thức khác đã kết nối với đúng kênh, chẳng hạn ứng dụng di động. Giữ một bản nháp hoạt động, ghi nơi lưu. Nếu không có trình biên tập khả dụng hoặc không thể chuyển bản gốc, ghi BLOCKED_MUSIC và lý do, giữ tệp Drive, không đăng thiếu nhạc. Không tải nhạc từ nguồn ngoài.
+
+1. Video bán hàng ưu tiên Commercial Music Library, kiểm tra quyền theo kênh, vùng và hình thức đăng. Đọc https://support.tiktok.com/en/business-and-creator/creator-and-business-accounts/commercial-use-of-music-on-tiktok khi cần. Không tự nhận có giấy phép. Nếu ứng viên không đủ điều kiện, thử bài khác trong ba nhóm.
+2. Xem hook, cảm xúc, nhịp lời và đoạn lộ kết quả. Đồ dùng, bán hàng vui, lời gần gũi ưu tiên Việt remix/DJ. Làm đẹp, biến hình, chuyển cảnh giàu giai điệu ưu tiên Trung remix/DJ. Công nghệ, tốc độ, reveal mạnh có thể dùng phonk. Tìm bằng tên thể loại, ví dụ VinaHouse, Việt remix, DJ Việt, 中文DJ, 抖音热歌 Remix, phonk, drift phonk. Đối chiếu bản thu và nghệ sĩ, không suy ngôn ngữ từ tên tài khoản.
+3. Lấy ứng viên từ xu hướng, phổ biến và tìm kiếm trong TikTok. So ít nhất ba bản nếu có. Lọc đoạn phù hợp, không tranh giọng và đủ thời lượng. Trong nhóm phù hợp ưu tiên nhiều video sử dụng nhất, so trên cùng giao diện và thị trường. Khi gần ngang nhau ưu tiên xu hướng hiện tại, khả năng khớp nhịp rồi bài chưa dùng gần đây. Nếu không hiện số lượt thì dùng thứ tự bảng thịnh hành hoặc nhãn phổ biến thật, ghi “không hiện số”. Không coi lượt xem là lượt dùng. Ghi tên, nghệ sĩ, ID/link âm, nhóm, số lượt hoặc thứ hạng kèm thời gian và lý do chọn. Chỉ chọn một bài.
+4. Chọn đoạn ít lời, để điểm rơi đầu khớp lần lộ kết quả, tránh che xung SFX đầu. Giữ tiếng gốc 100%, thử nhạc 6–10% nếu có thanh phần trăm, phonk bass dày bắt đầu 4–6%. Nghe lại đầu, đoạn nhiều SFX nhất, giá và CTA. Hạ từng 2 điểm nếu mất phụ âm hoặc giọng yếu. Nếu không chỉnh được mức, chọn đoạn khác có độ lớn phù hợp. Không đọc được số thì ghi mức tương đối. Đảm bảo có nhạc thật và giọng rõ đến cuối. Nếu không thể đánh giá được bản phối, lưu bản nháp chờ kiểm tra.
+5. Ghi MUSIC_READY kèm mã việc, tài khoản, hash MP4, ID nháp nếu có, âm, offset, mức âm và thời gian. Khi nối lại kiểm đúng âm còn trong dự án, không cộng lớp mới. Nếu tệp, kênh hay quyền nhạc thay đổi thì chọn lại. Nếu đã SUBMITTING hoặc có khả năng gửi, chỉ đối soát theo 09. Sau đăng kiểm cả tiếng gốc và nhạc. Nếu âm bị tắt, ghi tình trạng trên đúng bài, không đăng bản trùng.

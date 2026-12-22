@@ -1,0 +1,80 @@
+[
+  {
+    "world": "studio",
+    "backdrop": "paper",
+    "target": "Thân máy ảnh",
+    "reason": "Để lộ nếp gấp ống kính",
+    "size": "medium",
+    "eye": [
+      0.6,
+      0.85,
+      5.2
+    ],
+    "look": [
+      0,
+      0.32,
+      0
+    ],
+    "fov": 36,
+    "move": "arc",
+    "amount": 9,
+    "hold": [
+      4,
+      7
+    ],
+    "in": 0,
+    "out": 50
+  },
+  {
+    "world": "studio",
+    "backdrop": "paper",
+    "target": "Chi tiết con mắt",
+    "reason": "Đọc chi tiết cận cảnh",
+    "size": "macro",
+    "eye": [
+      0,
+      0,
+      5
+    ],
+    "look": [
+      0,
+      0,
+      0
+    ],
+    "fov": 36,
+    "move": "lock",
+    "amount": 0,
+    "hold": [
+      4,
+      7
+    ],
+    "in": 50,
+    "out": 106
+  },
+  {
+    "world": "studio",
+    "backdrop": "paper",
+    "target": "Thân máy ảnh",
+    "reason": "Chốt ánh nhìn vào thân máy",
+    "size": "medium",
+    "eye": [
+      0.25,
+      0.8,
+      5.5
+    ],
+    "look": [
+      0,
+      0.32,
+      0
+    ],
+    "fov": 36,
+    "move": "dolly",
+    "amount": 0.057,
+    "hold": [
+      4,
+      7
+    ],
+    "in": 106,
+    "out": 158
+  }
+]

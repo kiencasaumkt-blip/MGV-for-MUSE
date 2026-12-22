@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><link rel="stylesheet" href="type-depth.css">
+<style>@font-face{font-family:Hero;src:url('./fonts/BarlowCondensed-Bold.ttf')}body{margin:0;overflow:hidden;font-family:Hero,sans-serif}canvas{width:1080px;height:1920px}.mgv-title{top:10%;font-size:123px}</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script></head>
+<body><canvas id="stage"></canvas><h1 class="mgv-title ink"><span class="small">Đổi góc máy</span>ĐỔI CẢNH.</h1>
+<script type="module">
+import {studio,ease} from './cinema.mjs';
+const rig=studio(document.querySelector('#stage'),{paper:0xe6e0d7,dof:true});
+const {pivot}=await rig.hero('./assets/hero.glb',2.55);
+const title=document.querySelector('h1');
+const eye=await rig.photo('./assets/eye.png',[0,0,0],5.9);
+import {words4} from './words4.mjs';
+title.textContent='';
+const draw=words4(title,[{id:'a',text:'ĐỔI',at:0,out:48},{id:'b',text:'GÓC',at:7,out:48},{id:'c',text:'MÁY',at:15,out:48},{id:'d',text:'NHÌN KỸ!',at:108,out:157}]);
+import {shoot5} from './camera5.mjs';
+const camPlan=await (await fetch('./camera.json')).json();
+window.__seekToFrame=(frame,textFrame)=>{
+ draw(textFrame);
+ pivot.visible=frame<50 || frame>=106;eye.visible=!pivot.visible;
+ title.style.opacity=eye.visible?0:1;
+ shoot5(rig,camPlan,frame,{aperture:eye.visible?0:.0008});
+};
+window.__seekToFrame(0,0);window.__v2Ready=true;
+</script></body></html>

@@ -1,0 +1,21 @@
+[
+  {
+    "source": "https://github.com/TongDucThanhNam/seek2mp4",
+    "commit": "a6ed0cef503264d4dbd4df22b472349003becebb",
+    "package": "seek2mp4@0.2.9",
+    "license": "Apache-2.0"
+  },
+  {
+    "source": "https://github.com/CloudAI-X/threejs-skills",
+    "commit": "208aaaf983468db1eb9d110ad3cb53afbd0039eb",
+    "license": "MIT",
+    "skills": [
+      "lighting",
+      "materials",
+      "loaders",
+      "textures",
+      "asset-pipeline",
+      "postprocessing"
+    ]
+  }
+]

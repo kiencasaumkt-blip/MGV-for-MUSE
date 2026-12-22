@@ -1,0 +1,3 @@
+[
+  {"in":0,"out":60,"meaning":"Đổi góc để thấy thân máy và cơ cấu xếp","kind":"mesh","asset":"assets/hero.glb","source":"https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/AntiqueCamera","rights":"UX3D / Maximillan Kamps, CC0 1.0 for the model, separate UX3D logo. Technical test only.","camera":"Macro ba phần tư, lùi theo cung về chính diện","focus":"Mép bạc của ống kính","action":"Mặt bên thu hẹp khi thấy khung chân","exit":"Tâm ống kính trùng vòng tròn ở shot sau"}
+]
