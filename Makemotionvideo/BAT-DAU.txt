@@ -1,9 +1,0 @@
-MAKEMOTIONVIDEO 5.0 — GEMINI NEON MEDIUM
-
-1. Giải nén nguyên gói vào thư mục mới. Giữ thư mục .agents đi cùng AGENTS.md. Mở thư mục Makemotionvideo có AGENTS.md làm workspace trong Antigravity.
-2. Gửi kịch bản như bình thường. Không cần gửi lại video 1, kho SFX hoặc prompt hướng dẫn. Không cần thao tác với Muse.
-3. Lần đầu có thể cần mạng để cài công cụ, GPU runtime và tải model. Nếu máy đã sẵn sàng thì dùng môi trường hiện có. CAI-DAT.ps1 là lựa chọn cài toàn máy cho Windows, giữ bản cũ nếu đã tồn tại. Mở đúng workspace này để dùng 5.0.
-
-Điểm mới nằm trong .agents/skills/makemotionvideo/references/15-camera-direction.md, 16-sound-design.md và 17-case.md.
-Kho 244 tệp do bạn cung cấp ở assets/sfx5, có chỉ mục tên gốc. Không cần giải nén thêm. Không mặc định tất cả tệp có quyền thương mại. Chỉ thử và xuất cục bộ.
-Bản đầy đủ lớn hơn 25 MB. Giải nén từ ổ đĩa và mở thư mục, không gửi cả ZIP qua ô chat giới hạn 25 MB.

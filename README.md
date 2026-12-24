@@ -1,30 +1,41 @@
-# MGV for MUSE · 5.0.1
+# MGV 2.0 cho Muse
 
-Từ một chủ đề hoặc kịch bản đến video dọc có giọng nam, hiệu ứng theo hành động và một bài nhạc được chọn ngay trên TikTok.
+Muse điều phối từ kịch bản đến Drive và TikTok. Antigravity Remote dựng bằng **Motion Video 8.1**. Cả hai phiên bản đều công khai.
 
-## Cài từ một liên kết
+| Phiên bản | Bộ dựng | Mã nguồn | Tải về |
+|---|---|---|---|
+| **MGV 2.0** | Motion Video 8.1 | [Mở bản 2.0](https://github.com/kiencasaumkt-blip/MGV-for-MUSE/tree/v2.0) | [ZIP 2.0](https://github.com/kiencasaumkt-blip/MGV-for-MUSE/releases/download/v2.0/MGV-2.0.zip) |
+| MGV 1.0 | Makemotionvideo 5.0.1 | [Mở bản gốc](https://github.com/kiencasaumkt-blip/MGV-for-MUSE/tree/v1.0) | [ZIP 1.0](https://github.com/kiencasaumkt-blip/MGV-for-MUSE/archive/refs/tags/v1.0.zip) |
 
-Gửi URL kho GitHub này cho Muse kèm câu **“Cài MGV for MUSE từ repo này.”** Muse đọc [SKILL.md](SKILL.md) và [hướng dẫn cài](muse/00_README-HUONG-DAN-MUSE.md). Nếu chỉ nhận được giao diện GitHub, mở bản Raw của từng tệp. Đọc qua cùng commit. Không cần chuyển gần 150 MB qua chat.
+## Cài bằng một tin nhắn
 
-- Muse lưu hướng dẫn trong [muse](muse). Khi có quyền ghi, tự lưu vào workspace riêng và giữ bản cấu hình đang dùng. Nếu chỉ có chat, cho biết giới hạn của phiên.
-- Máy dựng nhận toàn bộ [Makemotionvideo](Makemotionvideo) qua [Antigravity Remote](https://antigravity.google.com/remote). Làm theo [bước 03](muse/03_setup-antigravity-makemotionvideo__SKILL.md). Cần máy đã kết nối, công cụ dựng và model. Gói gồm tệp gốc, 244 nguồn âm và tài liệu. Không dùng Git LFS hoặc gói ZIP lồng.
-- Drive lưu MP4 gồm giọng và hiệu ứng. Muse ghép một bản Việt remix/DJ, Trung remix/DJ hoặc phonk phù hợp khi đăng qua TikTok. Chọn theo [quy tắc nhạc](muse/10_chon-nhac-tiktok__SKILL.md). Cần trình chỉnh sửa TikTok hỗ trợ chọn nhạc trên tài khoản đích.
-- Cấu hình, nhật ký thật và sản phẩm ở workspace riêng. Tệp công khai chỉ là mẫu. Kiểm tra bảng giá đang dùng trước khi chạy.
+> Cài MGV 2.0 từ https://github.com/kiencasaumkt-blip/MGV-for-MUSE/tree/v2.0
 
-## Lệnh hằng ngày
+Muse đọc [SKILL.md](SKILL.md) rồi [hướng dẫn cài](muse/00_README-HUONG-DAN-MUSE.md). Muse lưu các hướng dẫn điều phối. Máy dựng chỉ mở thư mục Motion-Video-8.1 theo [bước 03](muse/03_setup-antigravity-makemotionvideo__SKILL.md). Tải gói từ GitHub trên máy dựng để không phải chuyển kho media qua chat. Cài đặt không khởi động ca sản xuất hay đăng bài.
+
+## Khi đã cài
 
 | Bạn gửi | Muse thực hiện |
 |---|---|
-| Cài MGV for MUSE | Cài và ghi nhận phần còn thiếu |
 | Chỉ viết 1 kịch bản | Dừng sau lời và caption |
-| Dựng thử 1 video, không đăng | Tạo MP4 có giọng và SFX, lưu Drive |
-| Chạy 1 video Muse AI | Tìm tin, viết, dựng, thêm nhạc, đăng một lần và trả link |
-| Tiếp tục ca | Nối từ trạng thái đã lưu và đối soát trước khi gửi |
+| Một kịch bản hoặc “Dựng thử, không đăng” | Dựng, kiểm và lưu MP4 vào Drive |
+| Chạy 1 video Muse AI | Tìm tin, viết, dựng, chọn nhạc trên TikTok và đăng một lần theo kênh đã gắn |
+| Tiếp tục ca | Đọc trạng thái và đối soát lần gửi trước |
 
-Nếu chỉ gửi một kịch bản, dựng thử và lưu Drive. Khi yêu cầu đăng rõ ràng hoặc chạy trọn ca, dùng kênh đã gắn. Lệnh cài không phát sinh bài đăng.
+## Điểm mới
 
-## Bản 5.0.1
+- Hình đen trắng, nền giấy sáng, màu đỏ, tiêu đề Poppins và phụ đề một dòng gõ theo giọng. Máy trôi liên tục, bóng vật thể thay đổi theo hướng sáng, thỉnh thoảng thêm bóng chữ và biến hình.
+- Giọng nam power có bốn cách nhấn mới. Máy dựng dùng kho 244 hiệu ứng, xuất MP4 1080 × 1920, 30 fps và không ghép nhạc. Muse chọn một âm thanh được phép trên TikTok khi có lệnh đăng.
+- [Quy trình vận hành](muse/05_workflow-tong-auto-run__SKILL.md) giữ mã việc, phiên bản và kết quả kiểm tra. Nếu chưa có ThanMD, xem hướng dẫn ở bước 08 trước khi dùng bản giao.
 
-Tiêu đề và phụ đề dùng bóng rõ hơn. Nhóm trên dịch xuống 16 px và nhóm phụ đề dịch lên 16 px ở khung 1080×1920. SFX mặc định tăng 1 dB trước master. Bản dựng có 30 fps, mục tiêu video 15 Mbps. Mọi tệp của Makemotionvideo 5.0 được giữ trong cây thư mục, với các cập nhật tại chỗ cho quy tắc, CSS và mixer. Chạy python verify_bundle.py ở gốc để đối chiếu manifest.
+## Cài từ gói tải về
 
-Giấy phép và nguồn thư viện nằm trong Makemotionvideo/.agents/skills/makemotionvideo/library. Mẫu giọng, video và âm thanh do chủ bộ cung cấp. Kho công khai không cấp thêm quyền tái sử dụng tài sản bên thứ ba.
+Giải nén đủ cả thư mục ẩn .agents. Chạy trong thư mục chứa verify_bundle.py bằng Python 3.10 trở lên. Chọn đúng một lệnh cài theo vai trò trên từng máy. Nếu dùng trực tiếp thư mục Motion-Video-8.1 bên trong gói, có thể bỏ qua lệnh sao chép.
+
+    python verify_bundle.py
+    python verify_bundle.py --install muse --dest ../Muse-MGV-2.0
+    python verify_bundle.py --install renderer --dest ../MGV-2.0-renderer
+
+Bộ cài kiểm tra dữ liệu trước khi sao chép. Thư mục đích đã có nội dung khác sẽ được giữ nguyên. Công cụ dựng, mô hình giọng, quyền tạo ảnh, tài khoản và kết nối Drive, TikTok, Remote được kiểm tra riêng. Cấu hình cá nhân, lịch sử thật và sản phẩm luôn nằm ngoài repo. Không đưa khóa vào chat hoặc GitHub.
+
+Nguồn và giấy phép thư viện đi kèm bộ dựng. Việc công khai kho không cấp thêm quyền sử dụng tài sản của bên thứ ba. Kiểm tra bảng giá hiện hành và quyền dùng tư liệu cho từng ca.

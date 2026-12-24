@@ -1,0 +1,125 @@
+{
+  "language": "vi",
+  "profile": "power",
+  "steps": 24,
+  "lines": [
+    {
+      "id": "openA",
+      "seed": 6109,
+      "tts": "Dừng tay! Đổi nền thôi, sao đổi luôn cả mặt?",
+      "stress": "cả mặt",
+      "emotion": "snap",
+      "caption": "Đổi luôn cả mặt?",
+      "direction": "Quát chặn ngay âm đầu. Hỏi dồn, nhấn mạnh vào lỗi cuối câu."
+    },
+    {
+      "id": "02",
+      "direction": "Cay cú vì ảnh hỏng, bỏ tiếng hừ nếu kéo nhịp.",
+      "tts": "[dissatisfaction-hnn] Gõ một lượt thế này, hỏng hết!",
+      "caption": "Gõ dồn, hỏng hết!",
+      "stress": "hỏng hết",
+      "emotion": "heated"
+    },
+    {
+      "id": "03",
+      "direction": "Hãm lại. Chốt đanh, tách rõ nguyên tắc.",
+      "tts": "Mỗi lượt, sửa đúng một chi tiết!",
+      "caption": "Mỗi lượt một chi tiết",
+      "stress": "đúng một",
+      "emotion": "slam"
+    },
+    {
+      "id": "04",
+      "direction": "Nói như đang cầm tay chỉ việc",
+      "tts": "Đổi nền trước. Nhớ ghi, giữ nguyên khuôn mặt.",
+      "caption": "Đổi nền",
+      "stress": "giữ nguyên khuôn mặt",
+      "speed": 0.985,
+      "after_ms": 145,
+      "emotion": "reassure"
+    },
+    {
+      "id": "05",
+      "direction": "Đẩy nhịp rồi mỉm cười cuối câu",
+      "tts": "Ưng rồi thì đổi áo. Vẫn nhắc giữ nguyên mặt nha!",
+      "caption": "Đổi trang phục",
+      "stress": "đổi áo",
+      "speed": 1.065,
+      "after_ms": 115,
+      "emotion": "delight"
+    },
+    {
+      "id": "06",
+      "direction": "Gọn, hơi lên giọng",
+      "tts": "Cuối cùng, chỉnh ánh sáng.",
+      "caption": "Chỉnh ánh sáng",
+      "stress": "ánh sáng",
+      "speed": 1.015,
+      "after_ms": 175,
+      "emotion": "explain"
+    },
+    {
+      "id": "07",
+      "direction": "Ngạc nhiên khi mở ảnh kết quả",
+      "tts": "Nhìn xem, khác hẳn chưa nào?",
+      "caption": "Khác hẳn chưa?",
+      "stress": "khác hẳn",
+      "speed": 0.98,
+      "after_ms": 210,
+      "emotion": "curious"
+    },
+    {
+      "id": "08a",
+      "direction": "Nhắc tên gói riêng, có khoảng nghỉ",
+      "tts": "Gói số bốn nhé!",
+      "caption": "Gói 4",
+      "stress": "bốn",
+      "speed": 0.99,
+      "after_ms": 130,
+      "seed": 702,
+      "emotion": "reveal"
+    },
+    {
+      "id": "08b",
+      "direction": "Tách rõ số lượng khỏi tên gói",
+      "tts": "Bốn tỷ tô ken.",
+      "caption": "4 tỷ token",
+      "stress": "Bốn tỷ",
+      "speed": 0.975,
+      "after_ms": 195,
+      "seed": 703,
+      "emotion": "price",
+      "level_db": 0.4
+    },
+    {
+      "id": "08c",
+      "direction": "Chốt đanh, rõ tên gói, giữ lực đến cuối.",
+      "tts": "Muốn làm ngay? Nhắn mình gói bốn!",
+      "caption": "9 cá",
+      "stress": "gói bốn",
+      "seed": 704,
+      "emotion": "slam"
+    },
+    {
+      "id": "09",
+      "direction": "Trấn an bằng hỗ trợ cụ thể",
+      "tts": "Dùng vĩnh viễn, mình hướng dẫn đăng nhập luôn.",
+      "caption": "Có hướng dẫn đăng nhập",
+      "stress": "hướng dẫn đăng nhập",
+      "speed": 1.035,
+      "after_ms": 155,
+      "emotion": "warm"
+    },
+    {
+      "id": "10",
+      "direction": "Chốt lớn, rõ hành động, giữ dứt khoát đến âm cuối.",
+      "tts": "Các tình yêu ơi, nhắn mình gói bốn nhé!",
+      "caption": "Nhắn “Gói 4”",
+      "stress": "gói bốn",
+      "speed": 1.025,
+      "after_ms": 360,
+      "emotion": "verdict"
+    }
+  ],
+  "delivery81": "heated"
+}

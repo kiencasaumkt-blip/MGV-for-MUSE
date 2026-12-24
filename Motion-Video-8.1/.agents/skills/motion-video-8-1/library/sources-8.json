@@ -1,0 +1,54 @@
+{
+  "threejs-shaders": {
+    "LICENSE": {
+      "url": "https://raw.githubusercontent.com/cloudai-x/threejs-skills/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/LICENSE",
+      "sha256": "d26f12fa1a0e03fd5aa4d3cbf05262a9f1c684672d0864abac78b3bbb12b268c"
+    },
+    "SKILL.md": {
+      "url": "https://raw.githubusercontent.com/cloudai-x/threejs-skills/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-shaders/SKILL.md",
+      "sha256": "a21bffbbcf3c731916157ff4a65c6e8975b3ac7d55943e04fa992ba1ae832593"
+    }
+  },
+  "threejs-lighting": {
+    "LICENSE": {
+      "url": "https://raw.githubusercontent.com/cloudai-x/threejs-skills/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/LICENSE",
+      "sha256": "d26f12fa1a0e03fd5aa4d3cbf05262a9f1c684672d0864abac78b3bbb12b268c"
+    },
+    "SKILL.md": {
+      "url": "https://raw.githubusercontent.com/cloudai-x/threejs-skills/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-lighting/SKILL.md",
+      "sha256": "a6f3506ce98e53fbb0984e4b2531a4a5a8e4833fea68ee7d9961e8a3855d367d"
+    }
+  },
+  "threejs-materials": {
+    "LICENSE": {
+      "url": "https://raw.githubusercontent.com/cloudai-x/threejs-skills/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/LICENSE",
+      "sha256": "d26f12fa1a0e03fd5aa4d3cbf05262a9f1c684672d0864abac78b3bbb12b268c"
+    },
+    "SKILL.md": {
+      "url": "https://raw.githubusercontent.com/cloudai-x/threejs-skills/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-materials/SKILL.md",
+      "sha256": "7ad5968b61c694d45df10dd0f2bd6f252f86d9acf723cd7927dac8425feaaf66"
+    }
+  },
+  "threejs-postprocessing": {
+    "LICENSE": {
+      "url": "https://raw.githubusercontent.com/cloudai-x/threejs-skills/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/LICENSE",
+      "sha256": "d26f12fa1a0e03fd5aa4d3cbf05262a9f1c684672d0864abac78b3bbb12b268c"
+    },
+    "SKILL.md": {
+      "url": "https://raw.githubusercontent.com/cloudai-x/threejs-skills/9dd1234d3a3bbc23be6d0d46bce63c2962b940c6/skills/threejs-postprocessing/SKILL.md",
+      "sha256": "2a6e5c3634c79dbc77810243a3cf92382f7ea89ee0116d2e3a54aa7af357b3c4"
+    }
+  },
+  "OFL.txt": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/poppins/OFL.txt",
+    "sha256": "6be04893d770899a015649c7aa3b582f871b272f8747a92b78b17c3e5c8b2573"
+  },
+  "Poppins-Bold.ttf": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/poppins/Poppins-Bold.ttf",
+    "sha256": "983676516167748b74de6f4771fb384c664fd913acb8b471122ecacf5da5ea6c"
+  },
+  "Poppins-ExtraBold.ttf": {
+    "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/poppins/Poppins-ExtraBold.ttf",
+    "sha256": "f2ab17c1a63a0ecc12c2461848fc8a469395e3cd2d641803e889c643d9f958e1"
+  }
+}

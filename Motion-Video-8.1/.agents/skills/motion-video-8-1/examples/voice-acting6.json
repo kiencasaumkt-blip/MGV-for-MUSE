@@ -1,0 +1,61 @@
+{
+  "profile": "power",
+  "language": "vi",
+  "steps": 24,
+  "lines": [
+    {
+      "id": "v1",
+      "emotion": "blast",
+      "tts": "Dừng lại ngay!",
+      "stress": "",
+      "caption": "Dừng lại!",
+      "direction": "Gọi người sắp bấm lưu, lớn và gọn.",
+      "seed": 6700
+    },
+    {
+      "id": "v2",
+      "emotion": "drive",
+      "tts": "Bạn nhìn kỹ hai cái mắt này đi!",
+      "stress": "hai cái mắt",
+      "caption": "Nhìn vào mắt",
+      "direction": "Dồn ngay vào chi tiết đang được so.",
+      "seed": 6701
+    },
+    {
+      "id": "v3",
+      "emotion": "frustrated",
+      "tts": "Đổi mỗi cái nền, sao mặt cũng đổi theo vậy?",
+      "stress": "mặt",
+      "caption": "Đổi cả mặt?",
+      "direction": "Bực với kết quả, không trách khách.",
+      "seed": 6702
+    },
+    {
+      "id": "v4",
+      "emotion": "explain",
+      "tts": "Mỗi lượt mình sửa một phần thôi.",
+      "stress": "một phần",
+      "caption": "Mỗi lượt một phần",
+      "direction": "Chậm lại để chỉ đúng thao tác, vẫn rõ hơi.",
+      "seed": 6703
+    },
+    {
+      "id": "v5",
+      "emotion": "verdict",
+      "tts": "Đổi nền trước. Giữ nguyên khuôn mặt!",
+      "stress": "giữ nguyên",
+      "caption": "Giữ nguyên mặt",
+      "direction": "Nện vào điều kiện cần giữ.",
+      "seed": 6704
+    },
+    {
+      "id": "v6",
+      "emotion": "invite",
+      "tts": "Thử ngay trên ảnh của bạn nhé!",
+      "stress": "ảnh của bạn",
+      "caption": "Thử trên ảnh của bạn",
+      "direction": "Rủ thử bằng giọng vang, không thì thầm.",
+      "seed": 6705
+    }
+  ]
+}

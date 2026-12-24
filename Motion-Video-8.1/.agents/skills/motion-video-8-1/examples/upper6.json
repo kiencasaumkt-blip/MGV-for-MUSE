@@ -1,0 +1,28 @@
+[
+  {
+    "id": "intro",
+    "text": "Nói chuyện với AI",
+    "at": 2,
+    "out": 85,
+    "block": true,
+    "fx": "fade",
+    "className": "sub"
+  },
+  {
+    "id": "why",
+    "text": "PHẢI CHỜ?",
+    "at": 52,
+    "out": 85,
+    "block": true,
+    "fx": "punch",
+    "className": "hot"
+  },
+  {
+    "id": "demo",
+    "text": "Ngắt lời giữa chừng",
+    "at": 93,
+    "out": 160,
+    "block": true,
+    "fx": "wipe"
+  }
+]

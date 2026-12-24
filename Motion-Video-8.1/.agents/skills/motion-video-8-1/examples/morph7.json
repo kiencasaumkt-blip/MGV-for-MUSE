@@ -1,0 +1,27 @@
+{
+  "module": "morph7.mjs",
+  "morph": {
+    "host": "aperture",
+    "from": 18,
+    "to": 48
+  },
+  "layers": [
+    {
+      "kind": "host",
+      "id": "aperture",
+      "order": 12,
+      "w": 1080,
+      "h": 1080,
+      "at": 0,
+      "out": 90,
+      "keys": [
+        {
+          "f": 0,
+          "x": 540,
+          "y": 838,
+          "z": 0
+        }
+      ]
+    }
+  ]
+}

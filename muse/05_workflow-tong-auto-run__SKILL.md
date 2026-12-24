@@ -15,6 +15,7 @@ description: "Điểm vào của MGV khi chủ kênh yêu cầu chạy video Mus
     Ca / ID yêu cầu / ngày / kênh / phạm vi / số lượng / thư mục Drive
     Mã việc / trạng thái / bước tiếp / số lần sửa / lỗi / giờ cập nhật
     Chủ đề / góc / URL nguồn / gói / giá và phiên bản / lời sạch / caption
+    MGV / commit / phiên bản dựng / workspace S / trạng thái font
     Hội thoại dựng / bản rNN / ID MP4 Drive / SHA-256 / kết quả QC
     Âm TikTok / ID / nhóm nhạc / độ phổ biến và giờ đo / điểm bắt đầu / mức gốc và nhạc / bản nháp / trạng thái nhạc
     Ý định đăng lúc / trạng thái Studio / post ID / URL / giờ hẹn / đã ghi lịch sử

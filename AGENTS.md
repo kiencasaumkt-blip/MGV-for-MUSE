@@ -1,3 +1,3 @@
-# MGV for MUSE
+# MGV 2.0 cho Muse
 
-Muse đọc SKILL.md tại gốc. Agent dựng trong Antigravity mở Makemotionvideo/AGENTS.md và Makemotionvideo/.agents/skills/makemotionvideo/SKILL.md. Tất cả tệp sản xuất và cấu hình tài khoản lưu ngoài kho.
+Muse đọc SKILL.md tại gốc và các module trong muse/index.json. Khi cài chỉ lưu hướng dẫn và thiết lập môi trường. Antigravity mở workspace riêng của Motion Video 8.1, đọc AGENTS.md và .agents/skills/motion-video-8-1/SKILL.md bên trong đó. Chỉ Muse được điều phối đăng theo phạm vi ca. Dữ liệu cá nhân, lịch sử và sản phẩm đặt ngoài repo.

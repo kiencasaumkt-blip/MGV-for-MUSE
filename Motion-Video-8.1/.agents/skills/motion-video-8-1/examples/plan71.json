@@ -1,0 +1,85 @@
+{
+  "model": "gemini-nano-banana-3",
+  "beats": [
+    {
+      "id": "b01",
+      "cue": "A",
+      "speech": "Khoan đã! Sao cứ phải chờ nó nói hết vậy?",
+      "start": 0,
+      "end": 57,
+      "purpose": "Người đang đợi để nói chen vào",
+      "action": "Người đeo tai nghe giơ một ngón tay, miệng vừa hé thì dừng, mắt nhìn điện thoại bên phải.",
+      "camera": "Trung cảnh ngang mắt, nhân vật bên trái, trống phía tay.",
+      "focus": "Ngón tay đang dừng",
+      "join": "Theo hướng tay cắt cận vào màng micro.",
+      "assets": [
+        "b01"
+      ]
+    },
+    {
+      "id": "b02",
+      "cue": "B",
+      "speech": "Ngắt lời luôn đi! Thử xem nó có bắt kịp không!",
+      "start": 62,
+      "end": 126,
+      "purpose": "Cho thấy hành động ngắt lời",
+      "action": "Bàn tay đặt sát vành micro, vòng tín hiệu sắp tắt. Giữ khoảng trống để ráp sóng âm thật.",
+      "camera": "Cận lệch 30 độ, tâm màng ở một phần ba phải.",
+      "focus": "Màng kim loại và đầu ngón tay",
+      "join": "Khớp vành micro vào đĩa đỏ sau nhân vật.",
+      "assets": [
+        "b02"
+      ]
+    },
+    {
+      "id": "b03",
+      "cue": "C",
+      "speech": "Nó đang nói à? Ngắt lời luôn!",
+      "start": 130,
+      "end": 183,
+      "purpose": "Chờ phản ứng sau khi ngắt",
+      "action": "Cùng người đó nghiêng đầu nghe, tay hạ xuống, mắt chuyển sang màn hình.",
+      "camera": "Ngang mắt cùng trục, gần hơn cảnh đầu.",
+      "focus": "Ánh mắt",
+      "join": "Dừng cho xem bằng chứng gốc ở lớp riêng.",
+      "assets": [
+        "b03"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "id": "b01",
+      "role": "hero",
+      "subject": "A listener wearing a headset raising one finger, gaze right",
+      "composition": "Trung cảnh ngang mắt, nhân vật bên trái, trống phía tay.",
+      "continuity": "Same listener, same earcups, same silver microphone, key from upper left.",
+      "queries": [
+        "headset listener raising hand side view"
+      ],
+      "references": []
+    },
+    {
+      "id": "b02",
+      "role": "detail",
+      "subject": "A detailed metal studio microphone beside the hand",
+      "composition": "Cận lệch 30 độ, tâm màng ở một phần ba phải.",
+      "continuity": "Same listener, same earcups, same silver microphone, key from upper left.",
+      "queries": [
+        "studio microphone metal mesh close up"
+      ],
+      "references": []
+    },
+    {
+      "id": "b03",
+      "role": "hero",
+      "subject": "Same listener returning attention to the screen, hand lowered",
+      "composition": "Ngang mắt cùng trục, gần hơn cảnh đầu.",
+      "continuity": "Same listener, same earcups, same silver microphone, key from upper left.",
+      "queries": [
+        "headset person listening near screen profile"
+      ],
+      "references": []
+    }
+  ]
+}

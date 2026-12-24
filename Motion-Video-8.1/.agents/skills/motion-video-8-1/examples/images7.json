@@ -1,0 +1,64 @@
+{
+  "shots": [
+    {
+      "id": "hero-01",
+      "role": "hero",
+      "subject": "Three-quarter view of the exact object in reference 1",
+      "composition": "Contour facing right. Show the complete base.",
+      "continuity": "Same object, materials, silhouette and top-left key as hero-01",
+      "ratio": "9:16",
+      "references": [
+        {
+          "path": "assets/front.jpg",
+          "source": "REPLACE: first source",
+          "rights": "REPLACE: permission"
+        },
+        {
+          "path": "assets/side.jpg",
+          "source": "REPLACE: second source",
+          "rights": "REPLACE: permission"
+        }
+      ]
+    },
+    {
+      "id": "detail-02",
+      "role": "detail",
+      "subject": "A close photographic study of the functional detail",
+      "composition": "Place the relevant detail near center. Preserve real labels.",
+      "continuity": "Same object, materials, silhouette and top-left key as hero-01",
+      "ratio": "9:16",
+      "references": [
+        {
+          "path": "assets/front.jpg",
+          "source": "REPLACE: first source",
+          "rights": "REPLACE: permission"
+        },
+        {
+          "path": "assets/side.jpg",
+          "source": "REPLACE: second source",
+          "rights": "REPLACE: permission"
+        }
+      ]
+    },
+    {
+      "id": "near-03",
+      "role": "foreground",
+      "subject": "The nearest edge as a separate isolated occluder",
+      "composition": "Open space in the upper right. Do not hide the center.",
+      "continuity": "Same object, materials, silhouette and top-left key as hero-01",
+      "ratio": "9:16",
+      "references": [
+        {
+          "path": "assets/front.jpg",
+          "source": "REPLACE: first source",
+          "rights": "REPLACE: permission"
+        },
+        {
+          "path": "assets/side.jpg",
+          "source": "REPLACE: second source",
+          "rights": "REPLACE: permission"
+        }
+      ]
+    }
+  ]
+}
