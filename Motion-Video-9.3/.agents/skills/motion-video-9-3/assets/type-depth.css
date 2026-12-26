@@ -1,0 +1,22 @@
+/* 1080 × 1920. Overlay above the canvas, outside optical blur. */
+.mgv-title{position:absolute;left:7%;max-width:78%;margin:0;font-size:106px;line-height:1.12;letter-spacing:-.035em;font-weight:800;white-space:nowrap;color:#fffaf1;isolation:isolate;text-shadow:0 2px 2px #0c090840,0 9px 22px #0c090866,0 20px 58px #0c090838}
+.mgv-title.ink{color:#171515;text-shadow:0 2px 1px #fff6,0 6px 13px #40241424}
+.mgv-title .small{display:block;font-weight:500;font-size:.52em;line-height:1.25;letter-spacing:-.018em}
+.mgv-title em{font-family:var(--display-serif,serif);font-weight:600;letter-spacing:-.028em}
+.mgv-title .word{display:inline-block;will-change:transform,opacity,filter}
+.mgv-title .relief{color:#fffbf1;text-shadow:0 1px #c6b9a7,0 3px #9c9083,0 5px #716860,0 9px 14px #14101066,0 26px 48px #14101055}
+.mgv-behind{position:absolute;inset:auto -10% 8%;font-size:310px;line-height:1.06;letter-spacing:-.07em;opacity:.13;filter:blur(7px);pointer-events:none;white-space:nowrap}
+
+/* Makemotionvideo 6.0 • apply to one outer wrapper per group at 1080x1920 */
+:root{--mgv-inset:16px;--mgv-shadow:0 2px 3px #080b10b8,0 8px 17px #080b108c,0 17px 41px #080b1059}
+.mgv-title,.mgv-caption,[data-mgv-caption]{text-shadow:var(--mgv-shadow)}
+.mgv-title.ink,.mgv-caption.ink{ text-shadow:0 1px 2px #fff9,0 4px 8px #251d1938,0 10px 20px #251d1926 }
+[data-mgv-edge="top"]{translate:0 var(--mgv-inset)}
+/* Inset of upper elements and all non-caption lower elements stays at 16px. */
+[data-mgv-edge="bottom"]{translate:0 calc(-1 * var(--mgv-inset))}
+[data-mgv-edge="bottom"]:is(.mgv-caption,[data-mgv-caption]){translate:0 -48px}
+/* Motion Video 7.1. 1080x1920. 440px bottom plus the 48px existing lift. */
+.mgv-subtitles6{position:absolute;left:129px;right:129px;bottom:440px;margin:0;padding:0;text-align:center;line-height:1.22;font-size:58px;font-weight:500;white-space:nowrap;color:#fff;pointer-events:none;z-index:100;letter-spacing:0;font-kerning:normal}
+#comp .mgv-subtitles6,#comp .mgv-subtitles6 .spoken{background:none!important;box-shadow:none!important;border:0;filter:none!important;color:#fff!important;-webkit-text-fill-color:#fff;-webkit-text-stroke:0;opacity:1;text-shadow:.064em .086em .205em rgba(0,0,0,.98),.064em .086em .185em rgba(0,0,0,.87)}
+#comp .mgv-subtitles6::before,#comp .mgv-subtitles6::after,#comp .mgv-subtitles6 .spoken::before,#comp .mgv-subtitles6 .spoken::after{content:none!important;display:none!important;background:none!important}
+.mgv-subtitles6 .spoken{position:relative;display:inline-block;white-space:nowrap;vertical-align:top;line-height:inherit;font:inherit;letter-spacing:inherit;text-align:center;transform:skewX(-10deg);transform-origin:center center;transition:none;animation:none}

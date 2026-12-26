@@ -1,8 +1,0 @@
-MOTION VIDEO 8.1
-Mở thư mục Motion-Video-8.1 trong Antigravity và gửi kịch bản. Nếu nhận ZIP, giải nén cả .agents. Có thể chạy CAI-DAT.ps1 để cài riêng motion-video-8-1. Không cần gỡ bản 8.0. Khi có nhiều phiên bản, dùng đúng thư mục này. Bộ có sẵn thư viện hướng dẫn, mã dựng, font, ảnh mẫu và kho SFX. Tài khoản, quyền dùng model ảnh, trọng số model giọng và bộ chạy hệ thống không nằm trong ZIP.
-
-Mở Xem-thu-Motion-8.1.html bằng Chrome. Dừng ở giây 3,7 rồi đổi mục Ánh sáng để so vùng nét 8.1, toàn vật rõ, shader 8.0 và ảnh gốc. Chọn “Theo từng cảnh” để xem đúng cách phối chữ. Thử các font khác chỉ để so hình dáng. Trang xem thử không tiếng và dùng Manrope thay ThanMD. Đọc mục 21 khi hoàn thiện ThanMD bằng CapCut.
-
-Xem .agents/skills/motion-video-8-1/references/35-motion-va-khau-do.md để chỉnh đường đi, bóng, phối chữ và khẩu độ. Các tên nội bộ có số 6, 7 hay 8 là tên tương thích. Dùng file trong bộ 8.1 khi tạo dự án mới. Không ghi đè dự án cũ.
-
-Cập nhật 8.1 · Xem bóng chữ ở khung 75/222, chữ lật mở ở 93/222 và bóng bàn dài dần ở 165–218/222. Đọc mục 36 về giọng nam dứt khoát, điểm nhấn biến hình và kiểm tra từng ảnh. Bản HTML chỉ diễn thử phần hình.

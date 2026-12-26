@@ -3,8 +3,8 @@ from pathlib import Path
 import argparse, json, hashlib, shutil, tempfile, os
 
 ROOT=Path(__file__).resolve().parent
-RENDER='Motion-Video-8.1'
-ENTRY=RENDER+'/.agents/skills/motion-video-8-1/'
+RENDER='Motion-Video-9.3'
+ENTRY=RENDER+'/.agents/skills/motion-video-9-3/'
 META={'README.md','AGENTS.md','SKILL.md','VERSION.txt'}
 def digest(p):
     with p.open('rb') as f:
@@ -21,13 +21,18 @@ def validated():
     modules=json.loads((ROOT/'muse/index.json').read_text(encoding='utf8'))
     if set(modules)!={p.name for p in (ROOT/'muse').glob('*.md')} or len(modules)!=len(set(modules)):
         raise SystemExit('Invalid module index')
-    for name in [*META,'muse/index.json',*['muse/'+f for f in modules],RENDER+'/AGENTS.md',ENTRY+'SKILL.md',ENTRY+'references/36-giong-bong-chuyen-dong.md',ENTRY+'scripts/voice.py',ENTRY+'assets/motion7.mjs']:
+    for name in [*META,'muse/index.json',*['muse/'+f for f in modules],RENDER+'/AGENTS.md',ENTRY+'SKILL.md',ENTRY+'references/36-giong-bong-chuyen-dong.md',ENTRY+'scripts/voice.py',ENTRY+'assets/motion7.mjs',ENTRY+'references/39-gap8.md',ENTRY+'references/40-antigravity.md',ENTRY+'scripts/native93.py',ENTRY+'scripts/vox93.py',ENTRY+'scripts/master93.py',ENTRY+'assets/Gap8.wav']:
         if name not in items:raise SystemExit('Missing entry: '+name)
-    if (ROOT/'VERSION.txt').read_text().strip()!='2.0' or (ROOT/RENDER/'VERSION.txt').read_text().strip()!='8.1':
+    if (ROOT/'VERSION.txt').read_text().strip()!='3.0' or (ROOT/RENDER/'VERSION.txt').read_text().strip()!='9.3':
         raise SystemExit('Version mismatch')
     n=sum(p.startswith(ENTRY+'assets/sfx5/') and not p.endswith('.json') for p in items)
-    if n!=244 or sum(p.startswith(RENDER+'/') for p in items)!=900:raise SystemExit('Incomplete production resources')
-    print('MGV 2.0 OK | Motion Video 8.1 |',n,'SFX |',len(modules),'Muse modules |',len(items),'verified files')
+    if n!=233 or sum(p.startswith(RENDER+'/') for p in items)!=865:raise SystemExit('Incomplete production resources')
+    skill=ROOT/ENTRY
+    ref=json.loads((skill/'assets/gap8.json').read_text(encoding='utf8'))
+    bank=json.loads((skill/'assets/sfx5/index.json').read_text(encoding='utf8'))
+    if digest(skill/'assets/Gap8.wav')!=ref['sha256'] or len(bank)!=n or any(r['role']=='music' or items.get(ENTRY+'assets/sfx5/'+r['file'])!=r['sha256'] for r in bank):
+        raise SystemExit('Invalid Gap8 reference or effects bank')
+    print('MGV 3.0 OK | Motion Video 9.3 |',n,'SFX |',len(modules),'Muse modules |',len(items),'verified files')
     return items
 
 def install(items,role,dst):
