@@ -28,8 +28,13 @@ description: "Điểm vào của MGV khi chủ kênh yêu cầu chạy video Mus
 |---|---|
 | NEW | B1–B2 theo 06. Giữ chủ đề mới, nguồn và gói, lưu RESEARCHED. |
 | RESEARCHED | B3 theo 07, kiểm tra lời, nếu chỉ viết thì lưu WRITTEN và trả lời. Các ca khác lưu SCRIPTED. |
-| SCRIPTED | B4 theo 08. Ghi ID hội thoại và RENDERING trước khi giao dựng. |
-| RENDERING | Đọc hội thoại cũ, lấy kết quả theo đúng mã việc. Nếu chứng minh được hội thoại còn trống và chưa gửi, gửi lần đầu trong đó. Khi đã có đúng MP4 và báo cáo của mã việc, lưu RENDERED. Nếu chưa rõ, chỉ kiểm tra trạng thái, không tạo lệnh dựng thứ hai. |
+| SCRIPTED | Đọc toàn bộ 11, tạo Drive riêng. Ghi ID hội thoại, gửi lệnh A ở 08 và chờ WAITING_MUSE_IMAGES. |
+| WAITING_MUSE_IMAGES | Lấy requests.json cùng refs của ca. Xác minh phiếu rồi ghi GENERATING. |
+| GENERATING | Theo 11, tạo ảnh trong chính chat Muse, kiểm ảnh và upload đủ. Tiếp tục đúng phiếu chưa xong. |
+| IMAGE_SENT | Lưu link và đối soát tin B ở Remote. Nếu chưa gửi thì gửi đúng một lần. Đọc receipt94.json. |
+| IMAGE_FIX | Sửa riêng ID bị từ chối rồi gửi lại thông tin cùng hội thoại. Không mở ca khác. |
+| FILES_RECEIVED | Kiểm danh sách và kết quả duyệt ảnh của máy dựng. Chỉ chuyển RENDERING sau khi đủ ảnh và ready. |
+| RENDERING | Đọc hội thoại cũ, lấy kết quả theo đúng mã việc. Không gửi lại lệnh A hoặc tạo lại ảnh. Khi đã có đúng MP4 và báo cáo của mã việc, lưu RENDERED. Nếu chưa rõ, chỉ kiểm tra trạng thái, không tạo lệnh dựng thứ hai. |
 | RENDERED | B5 theo 08. Chỉ sau kiểm tra và lưu đúng tệp mới ghi READY. |
 | READY | Chỉ dựng thì ghi SAVED và trả Drive. Ca đăng chuyển B6 theo 09 sau khi đối chiếu lại phạm vi và kênh. |
 | MUSIC_PENDING / MUSIC_READY | Tiếp tục đúng bản nháp ở 09 và 10. Đối chiếu MP4, kênh, đoạn nhạc và phạm vi, không tải trùng. |
