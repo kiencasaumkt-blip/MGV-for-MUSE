@@ -19,6 +19,14 @@ if [[ "$(uname -sm)" != 'Linux x86_64' ]]; then echo 'Requires Linux x86_64'; ex
 for cmd in git uv curl; do command -v "$cmd" >/dev/null; done
 if [[ ! -x "$R/venv/bin/python" ]]; then uv venv --python 3.12 "$R/venv"; fi
 export VIRTUAL_ENV="$R/venv"
+# Fetch CPU weights in parallel with the Python and media dependencies.
+python "$S/scripts/fetch_fish5.py" >"$R/fetch.log" 2>&1 &
+fetch_pid=$!
+stop_fetch() {
+ if [[ -n "${fetch_pid:-}" ]]; then kill "$fetch_pid" 2>/dev/null || true; fi
+}
+trap stop_fetch EXIT
+
 if ! python -c 'import torch' 2>/dev/null; then uv pip install --index-url https://download.pytorch.org/whl/cpu torch; fi
 uv pip install numpy scipy pillow soundfile psutil tqdm requests huggingface_hub faster-whisper==1.2.1 playwright imageio-ffmpeg
 if ! command -v ffmpeg >/dev/null; then ln -s "$(python -c 'import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())')" "$R/tools/ffmpeg"; fi
@@ -47,6 +55,12 @@ if [[ ! -x "$R/audiocpp_server" ]]; then
  fi
 fi
 "$R/audiocpp_server" --list-devices --json
+if ! wait "$fetch_pid"; then
+ fetch_pid=""
+ tail -10 "$R/fetch.log"
+ exit 1
+fi
+fetch_pid=""
 python "$S/scripts/setup_fish5.py" --install
 python - <<'PY'
 from playwright.sync_api import sync_playwright

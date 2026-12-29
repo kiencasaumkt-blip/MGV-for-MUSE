@@ -18,4 +18,11 @@ Nếu đã gắn repo thì dùng bản checkout đúng commit v5.0, bỏ bước
 
 Chỉ chạy thử khi xác minh giọng, nghe WAV và đọc cờ review. Nếu chỉ cài thì bỏ dòng test. Lần sau khôi phục S, MV11_FISH_HOME và source activate.sh trong mỗi shell, chạy remote5.py khi cần. Dùng thư mục công việc ngoài repo. Lưu giọng đã duyệt, cues, JSON, ảnh đã xử lý và MP4 vào Drive riêng trước khi môi trường bị thu hồi. Kiểm tra tệp thực mỗi lần nối lại, không giả định cache tồn tại giữa hai dự án.
 
-Script cài riêng môi trường Python, FFmpeg, FFprobe và Chromium headless, thử audio.cpp CPU portable có kiểm hash, tự biên dịch v0.9.7 khi binary không hợp glibc. Nếu thiếu thư viện hệ thống, xác minh quyền trước khi cài. Không tải weights cùng lúc với render. Khi tải bị chặn hoặc không đủ tài nguyên, báo BLOCKED_VOICE kèm lỗi thực, không đổi model hoặc lén dùng máy cá nhân. Không đưa model vào GitHub. Dùng [hướng dẫn Muse](MGV5.md) cho hai lượt giao ảnh.
+Script cài riêng môi trường Python, FFmpeg, FFprobe và Chromium headless, thử audio.cpp CPU portable có kiểm hash, tự biên dịch v0.9.7 khi binary không hợp glibc. Nếu thiếu thư viện hệ thống, xác minh quyền trước khi cài. Không tải weights cùng lúc với render. Khi tải bị chặn hoặc không đủ tài nguyên, báo BLOCKED_VOICE kèm lỗi thực, không đổi model hoặc lén dùng máy cá nhân. Không đưa model vào GitHub. Dùng [hướng dẫn Muse](Motion-Video-11.0/.agents/skills/motion-video-11-0/MGV5.md) cho hai lượt giao ảnh.
+
+### Tiếp tục khi bị ngắt
+Nếu lệnh cài kết thúc sớm, xem fetch.log trong MV11_FISH_HOME và trạng thái tiến trình trước khi chạy lại. Tải song song tối đa bốn phần 16 MiB, kiểm dải byte, lưu trạng thái sau từng phần. Chạy lại cùng lệnh và cùng thư mục để tiếp tục. Không xóa tệp đang tải. Sau khi đủ, kiểm SHA-256 trước khi đổi tên. Đừng ghi môi trường ảo hay model vào Git. Theo dõi qua tác vụ nền của Remote thay vì giữ một lệnh chờ quá giới hạn thời gian.
+
+Để kiểm tra kết xuất mà không phải thu lại, thay WAV bằng đường dẫn audio/voice.wav từ bài kiểm tra một câu, chọn tên MP4 chưa tồn tại. Lệnh sau dùng đúng mã vẽ của press99, font, phụ đề và âm thanh, xuất 30 khung thử. Không dùng làm phim giao khách.
+
+    python "$S/scripts/cloud_video5.py" WAV check5.mp4
