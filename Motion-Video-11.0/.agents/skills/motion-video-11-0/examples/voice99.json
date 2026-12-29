@@ -1,0 +1,20 @@
+{
+  "speaker": "Nam11",
+  "language": "vi",
+  "lines": [
+    {
+      "id": "a",
+      "tts": "Bạn nghe thấy gì không?",
+      "stress": "nghe",
+      "emotion": "challenge",
+      "acting99": "Hỏi bất ngờ, lên nhẹ cuối câu"
+    },
+    {
+      "id": "b",
+      "tts": "Đó là tiếng đồng hồ.",
+      "stress": "đồng hồ",
+      "emotion": "delight",
+      "acting99": "Mỉm cười khi bật mí"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Mở AGENTS.md và MGV5.md trong skill. Kiểm tra máy dựng Remote bằng python scripts/drama11.py --check.

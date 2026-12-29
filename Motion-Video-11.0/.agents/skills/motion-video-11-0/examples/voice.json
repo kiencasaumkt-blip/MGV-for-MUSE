@@ -1,0 +1,74 @@
+{
+  "source11": "Đừng mua theo giá rẻ. Kiểm tra hạn sử dụng trước khi mua để tránh mất tài khoản.",
+  "speaker": "Nam11",
+  "lines": [
+    {
+      "id": "c01",
+      "tts": "Dừng tay lại ngay, đừng chốt liều!",
+      "fish11": [
+        [
+          0,
+          "shouting"
+        ],
+        [
+          4,
+          "stern"
+        ]
+      ],
+      "stress": "ngay",
+      "acting99": "Quát để chặn hành động",
+      "emotion": "heated"
+    },
+    {
+      "id": "c02",
+      "tts": "Cứ ham giá rẻ mà mua thế à?",
+      "fish11": [
+        [
+          0,
+          "incredulous"
+        ],
+        [
+          4,
+          "skeptical"
+        ]
+      ],
+      "stress": "giá rẻ",
+      "acting99": "Hỏi vặn, bật cao ở cuối",
+      "emotion": "challenge"
+    },
+    {
+      "id": "c03",
+      "tts": "Kiểm tra hạn sử dụng trước khi mua đi!",
+      "fish11": [
+        [
+          0,
+          "urgent"
+        ],
+        [
+          2,
+          "emphatic"
+        ]
+      ],
+      "stress": "hạn sử dụng",
+      "acting99": "Dồn hơi vào hạn sử dụng",
+      "emotion": "drive"
+    },
+    {
+      "id": "c04",
+      "tts": "Không thì mất trắng tài khoản bây giờ!",
+      "fish11": [
+        [
+          0,
+          "angry"
+        ],
+        [
+          2,
+          "shouting"
+        ]
+      ],
+      "stress": "mất trắng",
+      "acting99": "Hạ thấp rồi bật vào mất trắng",
+      "emotion": "slam"
+    }
+  ]
+}

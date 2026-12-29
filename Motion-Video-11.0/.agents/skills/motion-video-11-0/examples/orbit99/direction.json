@@ -1,0 +1,408 @@
+{
+  "beats": [
+    {
+      "f": 0,
+      "subject": "clock",
+      "title": "QUÁ KHỨ",
+      "kicker": "Bạn có biết?",
+      "side": -1,
+      "move": "push",
+      "size": 766,
+      "light": "paper",
+      "overlay": false,
+      "anchor": [
+        542,
+        832
+      ],
+      "join": "match",
+      "tag": "01 / THỜI GIAN",
+      "hand": 66,
+      "offset": 85,
+      "ty": 399,
+      "height": 26,
+      "soft": 24,
+      "cast": 15,
+      "layout": "dial",
+      "sfx": 101,
+      "hit": 5,
+      "track": 55,
+      "tilt": -0.035,
+      "red": 392,
+      "pivot": [
+        0.4,
+        0.733
+      ],
+      "arm": 0.317,
+      "swipeDb": -17,
+      "fontSize": 150
+    },
+    {
+      "f": 79,
+      "subject": "sun",
+      "title": "MẶT TRỜI",
+      "kicker": "Ánh sáng từ",
+      "side": 1,
+      "move": "push",
+      "size": 1020,
+      "light": "night",
+      "overlay": true,
+      "anchor": [
+        582,
+        960
+      ],
+      "join": "portal",
+      "tag": "02 / ÁNH SÁNG",
+      "layout": "frame",
+      "globe": true,
+      "spin": true,
+      "cast": 45,
+      "soft": 46,
+      "height": 40,
+      "gate": [
+        500,
+        1150
+      ],
+      "hit": 93,
+      "sfx": 47,
+      "level": -16,
+      "ty": 918,
+      "swipeDb": -19
+    },
+    {
+      "f": 132,
+      "subject": "earth",
+      "title": "8 PHÚT",
+      "kicker": "Hơn",
+      "side": -1,
+      "move": "pull",
+      "size": 907,
+      "light": "paper",
+      "overlay": false,
+      "anchor": [
+        450,
+        961
+      ],
+      "join": "match",
+      "tag": "03  /  TRÁI ĐẤT",
+      "signal": [
+        940,
+        350,
+        520,
+        960
+      ],
+      "flight": 51,
+      "layout": "beam",
+      "ty": 435,
+      "globe": true,
+      "soft": 30,
+      "height": 35,
+      "cast": -22,
+      "hit": 148,
+      "sfx": 68,
+      "level": -16,
+      "swipeDb": -16
+    },
+    {
+      "f": 199,
+      "subject": "rise",
+      "title": "BẠN THẤY",
+      "kicker": "Vậy là…",
+      "side": 1,
+      "move": "push",
+      "size": 1030,
+      "light": "night",
+      "overlay": false,
+      "anchor": [
+        620,
+        990
+      ],
+      "join": "sweep",
+      "tag": "04 / CHÂN TRỜI",
+      "layout": "eclipse",
+      "window": true,
+      "ty": 460,
+      "sfx": 32,
+      "hit": 203,
+      "level": -18,
+      "soft": 50,
+      "height": 28,
+      "cast": 18,
+      "swipeDb": -19
+    },
+    {
+      "f": 241,
+      "subject": "surface",
+      "title": "8 PHÚT",
+      "kicker": "Mặt Trời của",
+      "side": -1,
+      "move": "arc",
+      "size": 1160,
+      "light": "night",
+      "overlay": true,
+      "anchor": [
+        490,
+        937
+      ],
+      "join": "portal",
+      "tag": "05 / QUÁ KHỨ",
+      "layout": "orbit",
+      "echo": "ÁNH SÁNG",
+      "sfx": 47,
+      "level": -15,
+      "hit": 259,
+      "spin": true,
+      "globe": true,
+      "gate": [
+        670,
+        997
+      ],
+      "soft": 24,
+      "height": 42,
+      "cast": -42,
+      "tail": "trước đấy!",
+      "tailAt": 276,
+      "red": 487,
+      "ty": 909,
+      "swipeDb": -18
+    }
+  ],
+  "frames": 300,
+  "series": "THIÊN VĂN    /    ÁNH SÁNG",
+  "label": "HỆ MẶT TRỜI    •    01",
+  "voice": [
+    {
+      "at": 1,
+      "file": "../audio/n0.wav",
+      "rate": 1.055
+    },
+    {
+      "at": 77,
+      "file": "../audio/n1.wav",
+      "rate": 1.06
+    },
+    {
+      "at": 131,
+      "file": "../audio/n2.wav",
+      "rate": 1.075
+    },
+    {
+      "at": 197,
+      "file": "../audio/n3.wav",
+      "rate": 1.09
+    }
+  ],
+  "captions": [
+    {
+      "at": 2,
+      "end": 34,
+      "words": [
+        [
+          2,
+          "Bạn"
+        ],
+        [
+          8,
+          "có"
+        ],
+        [
+          13,
+          "biết,"
+        ]
+      ]
+    },
+    {
+      "at": 34,
+      "end": 58,
+      "words": [
+        [
+          34,
+          "mình"
+        ],
+        [
+          39,
+          "đang"
+        ],
+        [
+          44,
+          "nhìn"
+        ],
+        [
+          48,
+          "về"
+        ]
+      ]
+    },
+    {
+      "at": 58,
+      "end": 82,
+      "words": [
+        [
+          58,
+          "quá"
+        ],
+        [
+          64,
+          "khứ?"
+        ]
+      ]
+    },
+    {
+      "at": 82,
+      "end": 133,
+      "words": [
+        [
+          82,
+          "Ánh"
+        ],
+        [
+          91,
+          "sáng"
+        ],
+        [
+          101,
+          "từ"
+        ],
+        [
+          108,
+          "Mặt"
+        ],
+        [
+          116,
+          "Trời"
+        ]
+      ]
+    },
+    {
+      "at": 133,
+      "end": 171,
+      "words": [
+        [
+          133,
+          "cần"
+        ],
+        [
+          141,
+          "hơn"
+        ],
+        [
+          148,
+          "tám"
+        ],
+        [
+          156,
+          "phút"
+        ]
+      ]
+    },
+    {
+      "at": 171,
+      "end": 199,
+      "words": [
+        [
+          171,
+          "để"
+        ],
+        [
+          177,
+          "tới"
+        ],
+        [
+          186,
+          "Trái"
+        ],
+        [
+          191,
+          "Đất."
+        ]
+      ]
+    },
+    {
+      "at": 199,
+      "end": 227,
+      "words": [
+        [
+          199,
+          "Vậy"
+        ],
+        [
+          206,
+          "là,"
+        ]
+      ]
+    },
+    {
+      "at": 227,
+      "end": 256,
+      "words": [
+        [
+          227,
+          "bạn"
+        ],
+        [
+          235,
+          "đang"
+        ],
+        [
+          239,
+          "thấy"
+        ],
+        [
+          244,
+          "Mặt"
+        ],
+        [
+          250,
+          "Trời"
+        ]
+      ]
+    },
+    {
+      "at": 256,
+      "end": 297,
+      "words": [
+        [
+          256,
+          "của"
+        ],
+        [
+          264,
+          "tám"
+        ],
+        [
+          270,
+          "phút"
+        ],
+        [
+          278,
+          "trước"
+        ],
+        [
+          284,
+          "đấy!"
+        ]
+      ]
+    }
+  ],
+  "foley": [
+    [
+      35,
+      32,
+      -20
+    ],
+    [
+      60,
+      68,
+      -16
+    ],
+    [
+      182,
+      101,
+      -15
+    ],
+    [
+      280,
+      59,
+      -23
+    ]
+  ]
+}

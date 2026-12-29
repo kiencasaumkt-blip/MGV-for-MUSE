@@ -3,8 +3,8 @@ from pathlib import Path
 import argparse, json, hashlib, shutil, tempfile, os
 
 ROOT=Path(__file__).resolve().parent
-RENDER='Motion-Video-9.4'
-ENTRY=RENDER+'/.agents/skills/motion-video-9-4/'
+RENDER='Motion-Video-11.0'
+ENTRY=RENDER+'/.agents/skills/motion-video-11-0/'
 META={'README.md','AGENTS.md','SKILL.md','VERSION.txt'}
 def digest(p):
     with p.open('rb') as f:
@@ -21,18 +21,19 @@ def validated():
     modules=json.loads((ROOT/'muse/index.json').read_text(encoding='utf8'))
     if set(modules)!={p.name for p in (ROOT/'muse').glob('*.md')} or len(modules)!=len(set(modules)):
         raise SystemExit('Invalid module index')
-    for name in [*META,'muse/index.json',*['muse/'+f for f in modules],RENDER+'/AGENTS.md',ENTRY+'SKILL.md',ENTRY+'references/36-giong-bong-chuyen-dong.md',ENTRY+'scripts/voice.py',ENTRY+'assets/motion7.mjs',ENTRY+'references/39-gap5.md',ENTRY+'references/40-muse.md',ENTRY+'scripts/muse94.py',ENTRY+'scripts/drive94.py',ENTRY+'references/41-chu.md','muse/11_dao-dien-anh-muse-drive__SKILL.md',ENTRY+'scripts/vox93.py',ENTRY+'scripts/master93.py',ENTRY+'assets/Gap5.wav']:
+    for name in [*META,'muse/index.json',*['muse/'+f for f in modules],RENDER+'/AGENTS.md',ENTRY+'SKILL.md',ENTRY+'references/36-giong-bong-chuyen-dong.md',ENTRY+'scripts/voice.py',ENTRY+'assets/motion7.mjs',ENTRY+'director10/11-GPU-101.md',ENTRY+'references/40-muse.md',ENTRY+'scripts/muse94.py',ENTRY+'scripts/drive94.py',ENTRY+'references/41-chu.md','muse/11_dao-dien-anh-muse-drive__SKILL.md',ENTRY+'scripts/drama11.py',ENTRY+'scripts/master93.py',ENTRY+'assets/Nam11.wav']:
         if name not in items:raise SystemExit('Missing entry: '+name)
-    if (ROOT/'VERSION.txt').read_text().strip()!='4.0' or (ROOT/RENDER/'VERSION.txt').read_text().strip()!='9.4':
+    if (ROOT/'VERSION.txt').read_text().strip()!='5.0' or (ROOT/RENDER/'VERSION.txt').read_text().strip()!='11.0':
         raise SystemExit('Version mismatch')
     n=sum(p.startswith(ENTRY+'assets/sfx5/') and not p.endswith('.json') for p in items)
-    if n!=233 or sum(p.startswith(RENDER+'/') for p in items)!=867:raise SystemExit('Incomplete production resources')
+    actual={p.relative_to(ROOT).as_posix() for p in (ROOT/RENDER).rglob('*') if p.is_file() and '__pycache__' not in p.parts and p.suffix!='.pyc'}
+    if n!=245 or actual!={k for k in items if k.startswith(RENDER+'/')}:raise SystemExit('Incomplete production resources')
     skill=ROOT/ENTRY
-    ref=json.loads((skill/'assets/gap5.json').read_text(encoding='utf8'))
+    ref=json.loads((skill/'assets/nam11.json').read_text(encoding='utf8'))
     bank=json.loads((skill/'assets/sfx5/index.json').read_text(encoding='utf8'))
-    if digest(skill/'assets/Gap5.wav')!=ref['sha256'] or len(bank)!=n or any(r['role']=='music' or items.get(ENTRY+'assets/sfx5/'+r['file'])!=r['sha256'] for r in bank):
-        raise SystemExit('Invalid Gap5 reference or effects bank')
-    print('MGV 4.0 OK | Motion Video 9.4 |',n,'SFX |',len(modules),'Muse modules |',len(items),'verified files')
+    if digest(skill/'assets/Nam11.wav')!=ref['sha256'] or len(bank)!=n or any(r['role']=='music' or items.get(ENTRY+'assets/sfx5/'+r['file'])!=r['sha256'] for r in bank):
+        raise SystemExit('Invalid Nam11 reference or effects bank')
+    print('MGV 5.0 OK | Motion Video 11.0 |',n,'SFX |',len(modules),'Muse modules |',len(items),'verified files')
     return items
 
 def install(items,role,dst):

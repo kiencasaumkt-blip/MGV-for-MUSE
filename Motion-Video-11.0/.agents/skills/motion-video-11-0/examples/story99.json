@@ -1,0 +1,88 @@
+{
+  "series": "ÂM THANH   /   01",
+  "beats": [
+    {
+      "subject": "ear",
+      "cue": [
+        "a",
+        1,
+        "nghe"
+      ],
+      "title": "NGHE",
+      "kicker": "Bạn có",
+      "side": 1,
+      "move": "push",
+      "light": "paper",
+      "size": 840,
+      "anchor": [
+        580,
+        930
+      ],
+      "join": "portal",
+      "layout": "orbit",
+      "intent": "Hướng sự chú ý vào tiếng động",
+      "action": "Bám đường tín hiệu tới tai",
+      "signal": [
+        55,
+        720,
+        565,
+        980
+      ],
+      "reject": "Tín hiệu chạm sai tai",
+      "arrival": [
+        "a",
+        2,
+        "thấy"
+      ],
+      "accents10": [
+        {
+          "kind": "recoil",
+          "cue": [
+            "a",
+            2,
+            "thấy"
+          ],
+          "sfx": 31,
+          "db": -21
+        }
+      ]
+    },
+    {
+      "subject": "watch",
+      "cue": [
+        "b",
+        2,
+        "tiếng"
+      ],
+      "title": "TÍCH TẮC",
+      "kicker": "Một nhịp",
+      "side": -1,
+      "move": "pull",
+      "light": "night",
+      "size": 740,
+      "anchor": [
+        450,
+        920
+      ],
+      "join": "match",
+      "layout": "dial",
+      "intent": "Hé lộ nguồn âm",
+      "action": "Lùi từ mặt số ra toàn đồng hồ",
+      "reject": "Chữ che trục kim",
+      "accents10": [
+        {
+          "kind": "detail",
+          "point": [
+            0.5,
+            0.5
+          ],
+          "cue": [
+            "b",
+            3,
+            "đồng"
+          ]
+        }
+      ]
+    }
+  ]
+}

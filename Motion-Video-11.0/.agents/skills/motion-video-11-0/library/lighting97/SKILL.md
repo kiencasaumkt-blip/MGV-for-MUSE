@@ -1,0 +1,15 @@
+---
+name: lighting97
+description: Điều khiển nền sáng sạch, vật liệu, shader, độ sâu, bóng đổ và kiểm tra ánh sáng của MP4.
+---
+
+# Ánh sáng và độ nét
+
+Đặt trước một mốc sáng trong từng phòng bằng rooms96. Chọn điểm sáng theo vị trí chiếu lên màn hình khi đọc, không lấy tọa độ world làm %. Nếu nhân vật bên phải và chữ đen bên trái, đưa pool về sau vai hoặc vùng giữa hai cụm. Để khoảng trống còn sáng sạch. Thay đổi hướng theo động cơ chuyển cảnh, tránh đèn sáng tối liên tục. Cùng series dùng chung màu giấy, đen trung tính và đỏ chủ đạo.
+
+- pool cho vật thể nhỏ, hướng mắt vào tay hoặc nút. rim để viền chủ thể đen tách nền. slit cho đường chéo theo dây hoặc cánh tay. stage cho bệ, giá và tổng kết. night chỉ dùng khi có ý đồ đối lập rõ hoặc người dùng yêu cầu. Đổi phòng bằng blend khoảng 10–16 frame khi trục camera thay đổi. Nền sáng đã có falloff trong room96.mjs, không phủ thêm lớp xám, gradient đen, noise, viền kính hoặc lớp mờ lên toàn khung. Grain mặc định tắt.
+- Chọn nguồn sáng chính từ trên trái hoặc theo highlight thật đã có. Đặt key8 dưới dạng [u,v] trên ảnh; trên trục ngang nên cùng phía với đèn phòng. Dùng fill trong shader để giữ rãnh và vân ở vùng tối, viền sáng mỏng tách mép, giảm gain khi cháy trán hoặc kính. Chỉ để một bóng tiếp xúc và một bóng tản ra xa cùng hướng, phần tiếp xúc đậm sát chân, phần xa loãng. longShadow81 mặc định false, chỉ một chủ thể tại một điểm nhấn hiếm. Thử length 52, alpha 0.09, frames 26 trên nền trống, bỏ nếu bóng đè vào chữ. Đừng vẽ thêm bản sao đen sau vật đã có bóng. Ảnh bằng chứng có lớp kê riêng. Chữ nhãn có bóng rất nhẹ còn tựa có bóng đọc rõ, không nhòe dấu.
+- material8 metal cho cạnh thép và bánh răng, glass cho mặt kính, matte cho nhựa mờ và than, plastic cho nhựa bán bóng, fabric cho vải, portrait chỉ cho da, paper cho thẻ và giấy, proof cho sản phẩm cần chính xác tuyệt đối. Cùng ảnh tay cầm thiết bị ưu tiên vùng mang thông tin. Không biến toàn tay thành kim loại. Chọn điểm nét bằng mắt, chuẩn hóa theo kích thước file kể cả alpha. Đặt lens81.focus vào đầu ngón, kim, mép tem hoặc logo. Vùng radius đủ chứa nét quan trọng, blur khoảng 0.6–1.5 cho sản phẩm, 1–2.2 cho ảnh người, tiền cảnh gần 2–4 nếu không chứa dữ liệu. Luôn xem ảnh ở 100% trước khi tăng sharpening. Tránh giả độ sâu bằng nhòe giữa vật. Shader tĩnh được nướng một lần, nếu cần đổi nét động đặt hai lớp ở hai độ sâu và kéo nét qua focus của cảnh.
+- Ví dụ cho đồng hồ kim, chỉnh lại sau khi nhìn đúng hình
+  {"material8":"metal","lightGain8":0.88,"key8":[0.24,0.21],"lens81":{"focus":[0.46,0.44],"radius":[0.38,0.32],"blur":1.15},"shadow":true,"longShadow81":false}
+- Kiểm giữa vùng sáng ở 1:1, rồi thu ảnh về 25%. Nền trông bẩn thì tắt lần lượt bóng dài, chữ ghost, vignette phụ. So mép alpha trên cả giấy và đỏ. Viền sáng dày thì sửa matte. Màu nhãn gốc sai thì trả proof. Nét kém ở cận thì kiểm detail8 và tỷ lệ vùng thật trước. Không tăng sharp toàn khung, không đẩy trắng mất texture. Xem review/audit97.json ở frame low, hold, largeChanges. Nền sáng nhưng vật to tràn dưới có thể bị gắn cờ đúng chủ ý, xem ảnh để phân biệt. Không tự tăng sáng theo trung bình của khung.

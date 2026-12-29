@@ -5,13 +5,13 @@ description: "B4 và B5 của ca MGV. Chuyển lời sang Neon Medium, xuất gi
 
 # B4–B5 · Dựng và giao đúng tệp
 
-Mở https://antigravity.google.com/remote, chọn máy và dự án đã lưu theo 03, dùng **Neon Medium**. Mỗi mã việc một hội thoại riêng, lưu liên kết và tên dự án ngay. Nếu đã tồn tại, tiếp tục đúng hội thoại. Đọc trọn 11. Tách hai tin A và B, tuyệt đối không gửi cùng lúc. Kiểm mã commit MGV 4.0 và S theo 03. Dùng đúng workspace 9.4, không gọi skill toàn máy cũ.
+Mở https://antigravity.google.com/remote, chọn máy và dự án đã lưu theo 03, dùng **Neon Medium**. Mỗi mã việc một hội thoại riêng, lưu liên kết và tên dự án ngay. Nếu đã tồn tại, tiếp tục đúng hội thoại. Đọc trọn 11. Tách hai tin A và B, tuyệt đối không gửi cùng lúc. Kiểm mã commit MGV 5.0 và S theo 03. Dùng đúng workspace 11.0, không gọi skill toàn máy cũ.
 
 ### Lệnh A · Dừng tại danh sách ảnh
 
-> MGV 4.0 [mã việc], bản [rNN], commit [SHA]. Mở [S]/SKILL.md của motion-video-9-4. Lời B3 [lời sạch], dữ kiện khóa [gói, số token, giá, điều kiện], tư liệu được phép [tệp và nguồn], giới hạn [thời lượng, nguyên văn hay cho phép biên tập]. Giữ đúng chủ đề và dữ kiện. Nếu không chốt lời, cải thiện hook và cách nói. Nếu chốt lời, giữ nguyên văn. Đọc 39 và 37. Dùng Gấp 5 qua VoxCPM2, snap cho câu chặn ngắn, heated cho lỗi, drive cho thao tác, price cho giá và slam để chốt. Không đọc thẻ. Nghe lại câu bị gắn cờ trong review/voice9.json, sửa vấp và mốc từ. Khóa voice.wav và cues.json trước khi dựng. Thời lượng theo lời nếu không có yêu cầu riêng.
+> MGV 5.0 [mã việc], bản [rNN], commit [SHA]. Mở [S]/SKILL.md của motion-video-11-0. Lời B3 [lời sạch], dữ kiện khóa [gói, số token, giá, điều kiện], tư liệu được phép [tệp và nguồn], giới hạn [thời lượng, nguyên văn hay cho phép biên tập]. Giữ đúng chủ đề và dữ kiện. Nếu không chốt lời, cải thiện hook và cách nói. Nếu chốt lời, giữ nguyên văn. Đọc director10/11-GPU-101.md và 03, 04. Dùng VoiceStudio Fish Drama 3. Lưu source11 và tts sạch, gắn fish11 ở đầu và chỗ đổi thái độ giữa câu theo examples/test11/voiceFish.json. Chạy voice.py, nghe và duyệt, khóa audio/voice.wav và cues.json. Chạy plan71.py init.
 >
- > Đọc 38, 26, 27 và 40. Nhận [link 01-input và ánh xạ câu]. Tìm ảnh bổ sung, ghi products9, plan71 và hits9, kiểm nguồn rồi fetch. Chạy drive94.py export [mã việc] [rNN]. Gửi requests.json và từng thư mục ref được liệt kê vào [link 02-requests]. Trả WAITING_MUSE_IMAGES, số lượng, link và ticket. Dừng tại đây, không tự sinh ảnh hoặc dựng trước.
+ > Đọc 38, 26, 27 và 40. Nhận [link 01-input và ánh xạ câu]. Tìm ảnh bổ sung, ghi products9, plan71 và hits9, kiểm nguồn rồi fetch. Chạy plan71.py prepare rồi drive94.py export [mã việc] [rNN]. Gửi requests.json và từng thư mục ref được liệt kê vào [link 02-requests]. Trả WAITING_MUSE_IMAGES, số lượng, link và ticket. Dừng tại đây, không tự sinh ảnh hoặc dựng trước.
 
 ### Muse thực hiện công đoạn hình
 
@@ -19,13 +19,13 @@ Theo 11, tạo ảnh trong chat hiện tại. Xác minh từng tệp gốc và d
 
 ### Lệnh B · Nhận ảnh rồi tiếp tục
 
-> Tiếp tục MGV 4.0 [mã việc] [rNN] [SHA] trong dự án cũ. Nhận [link riêng 03-results] gồm [N] ảnh và delivery.json. Tải tệp gốc, chạy drive94.py receive [mã việc] [rNN] --folder [thư mục tải]. Trả review/receipt94.json. Thiếu hoặc sai thì chỉ rõ id, ticket, lý do và chờ IMAGE_FIX. Khi đủ, inspect, kiểm từng ảnh trên ba nền và khớp câu, rồi ready. Báo FILES_RECEIVED và kết quả duyệt, tiếp tục dựng. Đọc mục 41, chữ chính Poppins 84/96/112, dòng phụ 56.
+> Tiếp tục MGV 5.0 [mã việc] [rNN] [SHA] trong dự án cũ. Nhận [link riêng 03-results] gồm [N] ảnh và delivery.json. Tải tệp gốc, chạy drive94.py receive [mã việc] [rNN] --folder [thư mục tải]. Trả review/receipt94.json. Thiếu hoặc sai thì chỉ rõ id, ticket, lý do và chờ IMAGE_FIX. Khi đủ, inspect, kiểm từng ảnh trên ba nền và khớp câu, rồi ready. Báo FILES_RECEIVED và kết quả duyệt, tiếp tục dựng. Đọc mục 41, chữ chính Poppins 84/96/112, dòng phụ 56.
 >
-> Theo 35–36 và 21–34. Hình chính có chiều sâu, chuyển động liên tục, nền giấy sáng, đỏ và đen trắng. Poppins cho chữ chính. ThanMD trắng nghiêng, không nền, phụ đề đủ lời, một dòng tối đa năm từ, tâm 540 đáy 1432. Giọng và SFX, music=false, gain_db=2.3. Khớp hình và SFX theo từ. Mục tiêu −10,3 LUFS-I, AAC tối đa −1 dBTP.
+> Theo 35–36 và 21–34. Hình chính có chiều sâu, chuyển động liên tục, nền giấy sáng, đỏ và đen trắng. Poppins cho chữ chính. ThanMD trắng nghiêng, không nền, phụ đề đủ lời, một dòng tối đa năm từ, tâm 540 đáy 1432. Giọng và SFX, music=false, nhấn âm theo động tác. Khớp hình và SFX theo từ. Mục tiêu −10,3 LUFS-I, AAC tối đa −1 dBTP.
 >
-> Theo mục 12, chạy direct9.py sync, plan71.py verify, detail8.py, artcheck.py, text_sync.py và mix.py. Kiểm review/sync9.json, master93.json, sfx-plan.json, sau đó render.py all. Đối chiếu hình, lời, số và mốc phụ đề. Khi thiếu font dùng quy trình CapCut ở 21. Không gửi nền trống, bản thử Manrope hoặc SRT như bản chính. Nếu chưa thể hoàn tất, trả BLOCKED_FONT kèm dự án để nối lại. Tại thư mục phim chạy Python của skill với [S]/scripts/mgv_qc.py [MP4] --job [mã việc], dùng --min-seconds và --max-seconds tương ứng khi được yêu cầu thời lượng khác mặc định. Kiểm lại chính file cuối sau mọi thay đổi.
+> Chạy mgv5.py sau plan71.py ready. Tạo story99.json từ cues, gắn subject hoặc secondary cho từng ảnh đúng nhịp. Theo MGV5.md chạy direct99.py bind, press99.py film99.json --preview, duyệt ảnh, press99.py film99.json rồi direct99.py film99.mp4. Kiểm spot99, master93 và nghe AAC. Không viền phụ đề, dùng bóng mềm rộng.
 >
-> Trả mã việc, bản, commit, đường dẫn S, phiên bản 9.4, nguồn MP4 tải được, SHA-256, số byte, thông số thật, báo cáo kiểm tra, trạng thái font, xác nhận music_enabled=false, báo cáo SFX, lời đã dùng, mốc bìa và gợi ý nhịp. Không đăng mạng xã hội.
+> Trả mã việc, bản, commit, đường dẫn S, phiên bản 11.0, nguồn MP4 tải được, SHA-256, số byte, thông số thật, báo cáo kiểm tra, trạng thái font, xác nhận music_enabled=false, báo cáo SFX, lời đã dùng, mốc bìa và gợi ý nhịp. Không đăng mạng xã hội.
 
 Chỉ đánh dấu RENDERED khi đúng mã việc, đúng bộ dựng và có bản giao hoàn chỉnh. Với BLOCKED_IMAGE, BLOCKED_VOICE, BLOCKED_FONT hoặc thiếu tài nguyên, lưu đường dẫn, trạng thái trả về và bước cần nối tiếp. Không đăng bản nháp, không dựng lại từ đầu.
 

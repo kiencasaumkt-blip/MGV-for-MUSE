@@ -1,0 +1,12 @@
+{
+  "music": false,
+  "auto_text": false,
+  "hook": {
+    "role": "bright",
+    "frame": 2,
+    "why": "Nhấn khoảnh khắc chủ thể vào hình. Sửa theo nội dung thật."
+  },
+  "events": [],
+  "gain_db": 5.3,
+  "accents96": []
+}

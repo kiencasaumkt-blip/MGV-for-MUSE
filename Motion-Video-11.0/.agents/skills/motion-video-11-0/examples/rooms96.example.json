@@ -1,0 +1,1472 @@
+{
+  "accents81": false,
+  "focus": [
+    {
+      "f": 0,
+      "z": 0
+    },
+    {
+      "f": 282,
+      "z": 0
+    }
+  ],
+  "rooms96": [
+    {
+      "at": 0,
+      "mode": "pool",
+      "x": 28,
+      "y": 34
+    },
+    {
+      "at": 88,
+      "mode": "slit",
+      "x": 72,
+      "y": 36,
+      "blend": 14
+    },
+    {
+      "at": 186,
+      "mode": "rim",
+      "x": 48,
+      "y": 42,
+      "blend": 6
+    }
+  ],
+  "world95": [
+    {
+      "in": 0,
+      "out": 188,
+      "keys": [
+        {
+          "f": 0,
+          "eye": [
+            -35,
+            -40,
+            1380
+          ],
+          "aim": [
+            15,
+            -20,
+            0
+          ],
+          "zoom95": 1.06,
+          "roll95": -2.0
+        },
+        {
+          "f": 28,
+          "eye": [
+            -10,
+            0,
+            1650
+          ],
+          "aim": [
+            0,
+            0,
+            0
+          ],
+          "zoom95": 1.0,
+          "roll95": 0.0
+        },
+        {
+          "f": 76,
+          "eye": [
+            55,
+            25,
+            1505
+          ],
+          "aim": [
+            25,
+            10,
+            0
+          ],
+          "zoom95": 1.03,
+          "roll95": 0.6
+        },
+        {
+          "f": 102,
+          "eye": [
+            70,
+            1280,
+            1785
+          ],
+          "aim": [
+            75,
+            1360,
+            0
+          ],
+          "zoom95": 0.95,
+          "roll95": 2.2
+        },
+        {
+          "f": 124,
+          "eye": [
+            15,
+            1870,
+            1630
+          ],
+          "aim": [
+            90,
+            1860,
+            0
+          ],
+          "zoom95": 1.0,
+          "roll95": -1.0
+        },
+        {
+          "f": 166,
+          "eye": [
+            245,
+            1815,
+            1495
+          ],
+          "aim": [
+            95,
+            1865,
+            0
+          ],
+          "zoom95": 1.05,
+          "roll95": 1.4
+        },
+        {
+          "f": 188,
+          "eye": [
+            210,
+            1875,
+            1410
+          ],
+          "aim": [
+            105,
+            1920,
+            0
+          ],
+          "zoom95": 2.38,
+          "roll95": 0.5
+        }
+      ]
+    },
+    {
+      "in": 188,
+      "out": 283,
+      "keys": [
+        {
+          "f": 188,
+          "eye": [
+            2050,
+            225,
+            1860
+          ],
+          "aim": [
+            2200,
+            195,
+            0
+          ],
+          "zoom95": 0.95,
+          "roll95": -1.6
+        },
+        {
+          "f": 222,
+          "eye": [
+            2175,
+            195,
+            1580
+          ],
+          "aim": [
+            2200,
+            195,
+            0
+          ],
+          "zoom95": 1.02,
+          "roll95": 0.0
+        },
+        {
+          "f": 258,
+          "eye": [
+            2245,
+            208,
+            1465
+          ],
+          "aim": [
+            2200,
+            212,
+            0
+          ],
+          "zoom95": 1.08,
+          "roll95": 0.0
+        },
+        {
+          "f": 283,
+          "eye": [
+            2272,
+            218,
+            1420
+          ],
+          "aim": [
+            2200,
+            220,
+            0
+          ],
+          "zoom95": 1.04,
+          "roll95": 0.0
+        }
+      ]
+    }
+  ],
+  "layers": [
+    {
+      "id": "hair",
+      "kind": "rule",
+      "order": 1,
+      "at": 0,
+      "out": 283,
+      "keys": [
+        {
+          "f": 0,
+          "x": 540,
+          "y": 142,
+          "z": 0
+        },
+        {
+          "f": 282,
+          "x": 540,
+          "y": 142,
+          "z": 0
+        }
+      ],
+      "w": 880,
+      "h": 2
+    },
+    {
+      "id": "folio_l",
+      "kind": "type",
+      "order": 2,
+      "at": 0,
+      "out": 283,
+      "keys": [
+        {
+          "f": 0,
+          "x": 210,
+          "y": 106,
+          "z": 0
+        }
+      ],
+      "text": "01  /  CHỐT ĐƠN",
+      "size": 22,
+      "style": "folio",
+      "silent": true,
+      "role81": "label"
+    },
+    {
+      "id": "folio_r",
+      "kind": "type",
+      "order": 2,
+      "at": 0,
+      "out": 283,
+      "keys": [
+        {
+          "f": 0,
+          "x": 892,
+          "y": 106,
+          "z": 0
+        }
+      ],
+      "text": "MV  9.6",
+      "size": 22,
+      "style": "folio",
+      "silent": true,
+      "role81": "body"
+    },
+    {
+      "id": "c1_ghost",
+      "kind": "type",
+      "order": 3,
+      "at": 0,
+      "out": 188,
+      "space95": [
+        -150,
+        -145,
+        -620
+      ],
+      "keys": [
+        {
+          "f": 0,
+          "x": 540,
+          "y": 908,
+          "z": 0,
+          "scale": 1.0,
+          "rz": -6
+        }
+      ],
+      "text": "10 GIÂY",
+      "size": 360,
+      "style": "tall ghost",
+      "face": "narrow",
+      "silent": true,
+      "shadowOnly81": true,
+      "opacity81": 0.2,
+      "dof": 0.004
+    },
+    {
+      "id": "c1_ring_offset",
+      "kind": "ring",
+      "order": 4,
+      "at": 0,
+      "out": 188,
+      "space95": [
+        -235,
+        -195,
+        -430
+      ],
+      "keys": [
+        {
+          "f": 0,
+          "x": 540,
+          "y": 908,
+          "z": 0,
+          "rz": 0
+        },
+        {
+          "f": 187,
+          "x": 540,
+          "y": 908,
+          "z": 0,
+          "rz": 22
+        }
+      ],
+      "w": 740,
+      "dof": 0.002
+    },
+    {
+      "id": "c1_red_slab",
+      "kind": "rect",
+      "order": 5,
+      "at": 0,
+      "out": 188,
+      "space95": [
+        255,
+        -25,
+        -310
+      ],
+      "keys": [
+        {
+          "f": 0,
+          "x": 540,
+          "y": 908,
+          "z": 0,
+          "scale": 1.0,
+          "rz": 0.0
+        }
+      ],
+      "w": 190,
+      "h": 960,
+      "dof": 0.002
+    },
+    {
+      "id": "c1_rule_v",
+      "kind": "rule",
+      "order": 6,
+      "at": 0,
+      "out": 188,
+      "space95": [
+        -355,
+        -20,
+        -250
+      ],
+      "keys": [
+        {
+          "f": 0,
+          "x": 540,
+          "y": 908,
+          "z": 0,
+          "scale": 1.0,
+          "rz": 0.0
+        }
+      ],
+      "w": 3,
+      "h": 1020,
+      "dof": 0.002
+    },
+    {
+      "id": "c1_rule_h",
+      "kind": "rule",
+      "order": 6,
+      "at": 0,
+      "out": 188,
+      "space95": [
+        -60,
+        295,
+        -250
+      ],
+      "keys": [
+        {
+          "f": 0,
+          "x": 540,
+          "y": 908,
+          "z": 0,
+          "scale": 1.0,
+          "rz": 0.0
+        }
+      ],
+      "w": 780,
+      "h": 3,
+      "dof": 0.002
+    },
+    {
+      "id": "c1_tag_tl",
+      "kind": "type",
+      "order": 8,
+      "at": 0,
+      "out": 188,
+      "space95": [
+        -215,
+        -562,
+        -75
+      ],
+      "keys": [
+        {
+          "f": 0,
+          "x": 540,
+          "y": 908,
+          "z": 0,
+          "scale": 1.0,
+          "rz": 0.0
+        }
+      ],
+      "text": "01  /  CẢNH BÁO",
+      "size": 24,
+      "style": "folio",
+      "role81": "label",
+      "silent": true,
+      "dof": 0.003
+    },
+    {
+      "id": "c1_lead_tl",
+      "kind": "type",
+      "order": 8,
+      "at": 0,
+      "out": 188,
+      "space95": [
+        -145,
+        -494,
+        -55
+      ],
+      "keys": [
+        {
+          "f": 0,
+          "x": 540,
+          "y": 908,
+          "z": 0,
+          "scale": 1.0,
+          "rz": 0.0
+        }
+      ],
+      "text": "Còn đúng mười giây thôi",
+      "size": 38,
+      "role81": "lead",
+      "silent": true,
+      "dof": 0.003
+    },
+    {
+      "id": "c1_meta_br",
+      "kind": "type",
+      "order": 8,
+      "at": 0,
+      "out": 188,
+      "space95": [
+        -200,
+        335,
+        -40
+      ],
+      "keys": [
+        {
+          "f": 0,
+          "x": 540,
+          "y": 908,
+          "z": 0,
+          "scale": 1.0,
+          "rz": 0.0
+        }
+      ],
+      "text": "GIỎ HÀNG  ·  00:10",
+      "size": 22,
+      "style": "folio",
+      "role81": "body",
+      "silent": true,
+      "dof": 0.003
+    },
+    {
+      "id": "c1_title_back",
+      "kind": "type",
+      "order": 7,
+      "at": 0,
+      "out": 188,
+      "space95": [
+        -45,
+        -356,
+        -70
+      ],
+      "keys": [
+        {
+          "f": 0,
+          "x": 540,
+          "y": 908,
+          "z": 0,
+          "scale": 1.0,
+          "rz": 0.0
+        }
+      ],
+      "text": "DỪNG LẠI!",
+      "size": 116,
+      "type90": false,
+      "maxWidth8": 960,
+      "face": "poppins",
+      "role81": "hero",
+      "headline8": true,
+      "dof": 0.004,
+      "hits9": [
+        {
+          "f": 8,
+          "fx": "punch"
+        }
+      ]
+    },
+    {
+      "id": "c1_eye",
+      "kind": "image",
+      "order": 10,
+      "at": 0,
+      "out": 188,
+      "space95": [
+        175,
+        15,
+        0
+      ],
+      "keys": [
+        {
+          "f": 0,
+          "x": 540,
+          "y": 908,
+          "z": 0,
+          "scale": 1.0,
+          "rz": 0.0
+        }
+      ],
+      "src": "assets/v2/assets/cutout/macro_eye.png",
+      "w": 534,
+      "h": 534,
+      "shadow": true,
+      "crop": "50% 49%",
+      "material8": "portrait",
+      "key8": [
+        0.28,
+        0.34
+      ],
+      "lightGain8": 1.18,
+      "lens81": {
+        "focus": [
+          0.5,
+          0.48
+        ],
+        "radius": [
+          0.3,
+          0.23
+        ],
+        "blur": 3.8
+      },
+      "longShadow81": {
+        "length": 102,
+        "alpha": 0.26,
+        "frames": 26
+      },
+      "hits9": [
+        {
+          "f": 24,
+          "fx": "focus"
+        }
+      ]
+    },
+    {
+      "id": "c1_title_front",
+      "kind": "type",
+      "order": 14,
+      "at": 0,
+      "out": 188,
+      "space95": [
+        -60,
+        202,
+        95
+      ],
+      "keys": [
+        {
+          "f": 0,
+          "x": 540,
+          "y": 908,
+          "z": 0,
+          "scale": 1.0,
+          "rz": 0.0
+        }
+      ],
+      "text": "ĐỪNG BẤM",
+      "size": 98,
+      "type90": false,
+      "maxWidth8": 920,
+      "style": "red",
+      "face": "poppins",
+      "role81": "hero",
+      "headline8": true,
+      "dof": 0.004,
+      "hits9": [
+        {
+          "f": 30,
+          "fx": "punch"
+        }
+      ]
+    },
+    {
+      "id": "c1_fg_sliver",
+      "kind": "rect",
+      "order": 18,
+      "at": 0,
+      "out": 188,
+      "space95": [
+        -430,
+        390,
+        295
+      ],
+      "keys": [
+        {
+          "f": 0,
+          "x": 540,
+          "y": 908,
+          "z": 0,
+          "scale": 1.0,
+          "rz": -5
+        }
+      ],
+      "w": 92,
+      "h": 260,
+      "dof": 0.015
+    },
+    {
+      "id": "bridge_rule_v",
+      "kind": "rule",
+      "order": 4,
+      "at": 0,
+      "out": 188,
+      "space95": [
+        45,
+        960,
+        -190
+      ],
+      "keys": [
+        {
+          "f": 0,
+          "x": 540,
+          "y": 908,
+          "z": 0,
+          "scale": 1.0,
+          "rz": 0.0
+        }
+      ],
+      "w": 3,
+      "h": 720,
+      "dof": 0.003
+    },
+    {
+      "id": "bridge_rule_h",
+      "kind": "rule",
+      "order": 4,
+      "at": 0,
+      "out": 188,
+      "space95": [
+        45,
+        960,
+        -190
+      ],
+      "keys": [
+        {
+          "f": 0,
+          "x": 540,
+          "y": 908,
+          "z": 0,
+          "scale": 1.0,
+          "rz": 0.0
+        }
+      ],
+      "w": 420,
+      "h": 2,
+      "dof": 0.003
+    },
+    {
+      "id": "bridge_scroll_txt",
+      "kind": "type",
+      "order": 15,
+      "at": 0,
+      "out": 188,
+      "space95": [
+        55,
+        995,
+        125
+      ],
+      "keys": [
+        {
+          "f": 0,
+          "x": 540,
+          "y": 908,
+          "z": 0,
+          "scale": 1.0,
+          "rz": 0.0
+        }
+      ],
+      "text": "KÉO XUỐNG  ↓",
+      "size": 62,
+      "style": "red",
+      "role81": "label",
+      "silent": true,
+      "dof": 0.007
+    },
+    {
+      "id": "c2_ghost",
+      "kind": "type",
+      "order": 3,
+      "at": 0,
+      "out": 188,
+      "space95": [
+        155,
+        1780,
+        -590
+      ],
+      "keys": [
+        {
+          "f": 0,
+          "x": 540,
+          "y": 908,
+          "z": 0,
+          "scale": 1.0,
+          "rz": 5
+        }
+      ],
+      "text": "VOUCHER",
+      "size": 320,
+      "style": "tall ghost",
+      "face": "narrow",
+      "silent": true,
+      "shadowOnly81": true,
+      "opacity81": 0.19,
+      "dof": 0.004
+    },
+    {
+      "id": "c2_rule_top",
+      "kind": "rule",
+      "order": 4,
+      "at": 0,
+      "out": 188,
+      "space95": [
+        90,
+        1405,
+        -260
+      ],
+      "keys": [
+        {
+          "f": 0,
+          "x": 540,
+          "y": 908,
+          "z": 0,
+          "scale": 1.0,
+          "rz": 0.0
+        }
+      ],
+      "w": 840,
+      "h": 2,
+      "dof": 0.002
+    },
+    {
+      "id": "c2_rule_left",
+      "kind": "rule",
+      "order": 4,
+      "at": 0,
+      "out": 188,
+      "space95": [
+        -325,
+        1860,
+        -260
+      ],
+      "keys": [
+        {
+          "f": 0,
+          "x": 540,
+          "y": 908,
+          "z": 0,
+          "scale": 1.0,
+          "rz": 0.0
+        }
+      ],
+      "w": 2,
+      "h": 910,
+      "dof": 0.002
+    },
+    {
+      "id": "c2_rule_bot",
+      "kind": "rule",
+      "order": 4,
+      "at": 0,
+      "out": 188,
+      "space95": [
+        90,
+        2315,
+        -260
+      ],
+      "keys": [
+        {
+          "f": 0,
+          "x": 540,
+          "y": 908,
+          "z": 0,
+          "scale": 1.0,
+          "rz": 0.0
+        }
+      ],
+      "w": 840,
+      "h": 2,
+      "dof": 0.002
+    },
+    {
+      "id": "c2_frame_inner",
+      "kind": "rect",
+      "order": 5,
+      "at": 0,
+      "out": 188,
+      "space95": [
+        60,
+        1885,
+        -235
+      ],
+      "keys": [
+        {
+          "f": 0,
+          "x": 540,
+          "y": 908,
+          "z": 0,
+          "scale": 1.0,
+          "rz": 0.0
+        }
+      ],
+      "w": 740,
+      "h": 640,
+      "style": "frame96thin",
+      "dof": 0.002
+    },
+    {
+      "id": "c2_frame_red",
+      "kind": "rect",
+      "order": 6,
+      "at": 0,
+      "out": 188,
+      "space95": [
+        105,
+        1845,
+        -145
+      ],
+      "keys": [
+        {
+          "f": 0,
+          "x": 540,
+          "y": 908,
+          "z": 0,
+          "scale": 1.0,
+          "rz": 0.0
+        }
+      ],
+      "w": 740,
+      "h": 640,
+      "style": "frame96",
+      "dof": 0.002
+    },
+    {
+      "id": "c2_tag_tl",
+      "kind": "type",
+      "order": 8,
+      "at": 0,
+      "out": 188,
+      "space95": [
+        -145,
+        1388,
+        -75
+      ],
+      "keys": [
+        {
+          "f": 0,
+          "x": 540,
+          "y": 908,
+          "z": 0,
+          "scale": 1.0,
+          "rz": 0.0
+        }
+      ],
+      "text": "02  /  MÃ GIẢM GIÁ",
+      "size": 24,
+      "style": "folio",
+      "role81": "label",
+      "silent": true,
+      "dof": 0.003
+    },
+    {
+      "id": "c2_tag_tr",
+      "kind": "type",
+      "order": 8,
+      "at": 0,
+      "out": 188,
+      "space95": [
+        345,
+        1388,
+        -75
+      ],
+      "keys": [
+        {
+          "f": 0,
+          "x": 540,
+          "y": 908,
+          "z": 0,
+          "scale": 1.0,
+          "rz": 0.0
+        }
+      ],
+      "text": "BƯỚC 02  ·  KÉO XUỐNG",
+      "size": 21,
+      "style": "folio",
+      "role81": "body",
+      "silent": true,
+      "dof": 0.003
+    },
+    {
+      "id": "c2_tag_bl",
+      "kind": "type",
+      "order": 13,
+      "at": 0,
+      "out": 188,
+      "space95": [
+        -135,
+        2165,
+        65
+      ],
+      "keys": [
+        {
+          "f": 0,
+          "x": 540,
+          "y": 908,
+          "z": 0,
+          "scale": 1.0,
+          "rz": 0.0
+        }
+      ],
+      "text": "KIỂM TRA GIÁ CUỐI",
+      "size": 22,
+      "style": "folio",
+      "role81": "label",
+      "silent": true,
+      "dof": 0.003
+    },
+    {
+      "id": "c2_tag_br",
+      "kind": "type",
+      "order": 13,
+      "at": 0,
+      "out": 188,
+      "space95": [
+        345,
+        2165,
+        65
+      ],
+      "keys": [
+        {
+          "f": 0,
+          "x": 540,
+          "y": 908,
+          "z": 0,
+          "scale": 1.0,
+          "rz": 0.0
+        }
+      ],
+      "text": "ƯU ĐÃI  [ -200K ]",
+      "size": 22,
+      "style": "folio red",
+      "role81": "label",
+      "silent": true,
+      "dof": 0.003
+    },
+    {
+      "id": "c2_title_back",
+      "kind": "type",
+      "order": 7,
+      "at": 0,
+      "out": 188,
+      "space95": [
+        100,
+        1510,
+        -30
+      ],
+      "keys": [
+        {
+          "f": 0,
+          "x": 540,
+          "y": 908,
+          "z": 0,
+          "scale": 1.0,
+          "rz": 0.0
+        }
+      ],
+      "text": "CHỌN MÃ",
+      "size": 109,
+      "type90": false,
+      "maxWidth8": 940,
+      "face": "poppins",
+      "role81": "hero",
+      "headline8": true,
+      "dof": 0.004,
+      "hits9": [
+        {
+          "f": 132,
+          "fx": "punch"
+        }
+      ]
+    },
+    {
+      "id": "c2_brain",
+      "kind": "image",
+      "order": 10,
+      "at": 0,
+      "out": 188,
+      "space95": [
+        55,
+        1855,
+        0
+      ],
+      "keys": [
+        {
+          "f": 0,
+          "x": 540,
+          "y": 908,
+          "z": 0,
+          "scale": 1.0,
+          "rz": -3
+        }
+      ],
+      "src": "assets/v2/assets/cutout/plaster_brain.png",
+      "w": 590,
+      "h": 491,
+      "shadow": true,
+      "material8": "paper",
+      "key8": [
+        0.72,
+        0.36
+      ],
+      "lightGain8": 1.18,
+      "lens81": {
+        "focus": [
+          0.48,
+          0.45
+        ],
+        "radius": [
+          0.31,
+          0.26
+        ],
+        "blur": 3.8
+      },
+      "longShadow81": {
+        "length": 96,
+        "alpha": 0.25,
+        "frames": 28
+      },
+      "hits9": [
+        {
+          "f": 146,
+          "fx": "focus"
+        }
+      ]
+    },
+    {
+      "id": "c2_title_front",
+      "kind": "type",
+      "order": 14,
+      "at": 0,
+      "out": 188,
+      "space95": [
+        115,
+        2080,
+        110
+      ],
+      "keys": [
+        {
+          "f": 0,
+          "x": 540,
+          "y": 908,
+          "z": 0,
+          "scale": 1.0,
+          "rz": 0.0
+        }
+      ],
+      "text": "GIẢM GIÁ",
+      "size": 114,
+      "type90": false,
+      "maxWidth8": 920,
+      "style": "red",
+      "face": "poppins",
+      "role81": "hero",
+      "headline8": true,
+      "dof": 0.004,
+      "hits9": [
+        {
+          "f": 152,
+          "fx": "punch"
+        }
+      ]
+    },
+    {
+      "id": "c3_ghost",
+      "kind": "type",
+      "order": 2,
+      "at": 188,
+      "out": 283,
+      "space95": [
+        2210,
+        65,
+        -600
+      ],
+      "keys": [
+        {
+          "f": 0,
+          "x": 540,
+          "y": 908,
+          "z": 0,
+          "scale": 1.0,
+          "rz": -5
+        }
+      ],
+      "text": "200K",
+      "size": 360,
+      "style": "tall ghost",
+      "face": "narrow",
+      "silent": true,
+      "shadowOnly81": true,
+      "opacity81": 0.21,
+      "dof": 0.004
+    },
+    {
+      "id": "c3_stage_beam",
+      "kind": "rect",
+      "order": 3,
+      "at": 188,
+      "out": 283,
+      "space95": [
+        2200,
+        90,
+        -310
+      ],
+      "keys": [
+        {
+          "f": 0,
+          "x": 540,
+          "y": 908,
+          "z": 0,
+          "scale": 1.0,
+          "rz": 0.0
+        }
+      ],
+      "w": 1180,
+      "h": 1360,
+      "style": "stagebeam96",
+      "dof": 0.002
+    },
+    {
+      "id": "c3_stage_floor",
+      "kind": "rect",
+      "order": 4,
+      "at": 188,
+      "out": 283,
+      "space95": [
+        2200,
+        505,
+        -230
+      ],
+      "keys": [
+        {
+          "f": 0,
+          "x": 540,
+          "y": 908,
+          "z": 0,
+          "scale": 1.0,
+          "rz": 0.0
+        }
+      ],
+      "w": 1560,
+      "h": 180,
+      "style": "stagefloor96",
+      "dof": 0.002
+    },
+    {
+      "id": "c3_horizon",
+      "kind": "rule",
+      "order": 5,
+      "at": 188,
+      "out": 283,
+      "space95": [
+        2200,
+        422,
+        -190
+      ],
+      "keys": [
+        {
+          "f": 0,
+          "x": 540,
+          "y": 908,
+          "z": 0,
+          "scale": 1.0,
+          "rz": 0.0
+        }
+      ],
+      "w": 1140,
+      "h": 3,
+      "dof": 0.002
+    },
+    {
+      "id": "c3_rule_v",
+      "kind": "rule",
+      "order": 5,
+      "at": 188,
+      "out": 283,
+      "space95": [
+        1815,
+        130,
+        -210
+      ],
+      "keys": [
+        {
+          "f": 0,
+          "x": 540,
+          "y": 908,
+          "z": 0,
+          "scale": 1.0,
+          "rz": 0.0
+        }
+      ],
+      "w": 2,
+      "h": 960,
+      "dof": 0.002
+    },
+    {
+      "id": "c3_tag_tl",
+      "kind": "type",
+      "order": 8,
+      "at": 188,
+      "out": 283,
+      "space95": [
+        1965,
+        -440,
+        -75
+      ],
+      "keys": [
+        {
+          "f": 0,
+          "x": 540,
+          "y": 908,
+          "z": 0,
+          "scale": 1.0,
+          "rz": 0.0
+        }
+      ],
+      "text": "03  /  CHỐT SỐ TIỀN",
+      "size": 24,
+      "style": "folio",
+      "role81": "label",
+      "silent": true,
+      "dof": 0.003
+    },
+    {
+      "id": "c3_tag_tr",
+      "kind": "type",
+      "order": 8,
+      "at": 188,
+      "out": 283,
+      "space95": [
+        2460,
+        -440,
+        -75
+      ],
+      "keys": [
+        {
+          "f": 0,
+          "x": 540,
+          "y": 908,
+          "z": 0,
+          "scale": 1.0,
+          "rz": 0.0
+        }
+      ],
+      "text": "TIẾT KIỆM NGAY",
+      "size": 22,
+      "style": "folio",
+      "role81": "body",
+      "silent": true,
+      "dof": 0.003
+    },
+    {
+      "id": "c3_contact_shadow",
+      "kind": "disk",
+      "order": 8,
+      "at": 188,
+      "out": 283,
+      "space95": [
+        2205,
+        428,
+        -35
+      ],
+      "keys": [
+        {
+          "f": 0,
+          "x": 540,
+          "y": 908,
+          "z": 0,
+          "scale": 1.0,
+          "rz": 0.0
+        }
+      ],
+      "w": 540,
+      "h": 50,
+      "style": "contactshadow96",
+      "dof": 0.002
+    },
+    {
+      "id": "c3_title_back",
+      "kind": "type",
+      "order": 7,
+      "at": 188,
+      "out": 283,
+      "space95": [
+        2200,
+        -263,
+        -105
+      ],
+      "keys": [
+        {
+          "f": 0,
+          "x": 540,
+          "y": 908,
+          "z": 0,
+          "scale": 1.0,
+          "rz": 0.0
+        }
+      ],
+      "text": "SUÝT MẤT",
+      "size": 134,
+      "type90": false,
+      "maxWidth8": 960,
+      "face": "poppins",
+      "role81": "hero",
+      "headline8": true,
+      "dof": 0.004,
+      "hits9": [
+        {
+          "f": 222,
+          "fx": "punch"
+        }
+      ]
+    },
+    {
+      "id": "c3_desk",
+      "kind": "image",
+      "order": 10,
+      "at": 188,
+      "out": 283,
+      "space95": [
+        2200,
+        140,
+        0
+      ],
+      "keys": [
+        {
+          "f": 0,
+          "x": 540,
+          "y": 908,
+          "z": 0,
+          "scale": 1.0,
+          "rz": 0.0
+        }
+      ],
+      "src": "assets/v2/assets/cutout/editor_desk.png",
+      "w": 560,
+      "h": 630,
+      "shadow": true,
+      "material8": "matte",
+      "key8": [
+        0.46,
+        0.24
+      ],
+      "lightGain8": 1.18,
+      "lens81": {
+        "focus": [
+          0.45,
+          0.38
+        ],
+        "radius": [
+          0.35,
+          0.3
+        ],
+        "blur": 3.6
+      },
+      "longShadow81": {
+        "length": 108,
+        "alpha": 0.27,
+        "frames": 24
+      },
+      "hits9": [
+        {
+          "f": 234,
+          "fx": "focus"
+        }
+      ]
+    },
+    {
+      "id": "c3_title_front",
+      "kind": "type",
+      "order": 14,
+      "at": 188,
+      "out": 283,
+      "space95": [
+        2200,
+        445,
+        110
+      ],
+      "keys": [
+        {
+          "f": 0,
+          "x": 540,
+          "y": 908,
+          "z": 0,
+          "scale": 1.0,
+          "rz": 0.0
+        }
+      ],
+      "text": "200.000Đ",
+      "size": 122,
+      "type90": false,
+      "maxWidth8": 940,
+      "style": "red halo200",
+      "face": "poppins",
+      "role81": "hero",
+      "headline8": true,
+      "dof": 0.004,
+      "hits9": [
+        {
+          "f": 248,
+          "fx": "punch"
+        }
+      ]
+    }
+  ],
+  "lighting8": {
+    "key": [
+      0.28,
+      0.34
+    ],
+    "gain": 1.18
+  }
+}

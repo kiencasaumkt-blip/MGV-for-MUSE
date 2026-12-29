@@ -1,0 +1,66 @@
+[
+  {
+    "id": "clock",
+    "path": "clock.jpg",
+    "sha256": "7f3651c2894e7539273308bda2a3b5358bacb23393123a8fa199d51fde369d2c",
+    "kind": "web",
+    "url": "https://commons.wikimedia.org/wiki/File:Agat_stopwatch.jpg",
+    "credit": "Nord794ub CC BY-SA 4.0",
+    "mask": "isnet",
+    "gain": 1.18
+  },
+  {
+    "id": "sun",
+    "path": "sun.jpg",
+    "sha256": "0b17d21de586c00cb1979d877bfdca44490c8596e35fc1c2378c940de84c5841",
+    "kind": "web",
+    "url": "https://sdo.gsfc.nasa.gov/assets/img/latest/latest_2048_0304.jpg",
+    "credit": "NASA / SDO",
+    "gain": 1.48,
+    "mask": "disc",
+    "circle": [
+      0.5,
+      0.5,
+      0.378
+    ]
+  },
+  {
+    "id": "earth",
+    "path": "earth.jpg",
+    "sha256": "9ad6e08b7986818671986adcf8e8e5f200154e77c6cac68ec9301326dd46a920",
+    "kind": "web",
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/2023/09/i/IMG004849.jpg",
+    "credit": "NASA",
+    "gain": 1.05,
+    "mask": "disc",
+    "circle": [
+      0.5,
+      0.5,
+      0.455
+    ]
+  },
+  {
+    "id": "rise",
+    "path": "rise.jpg",
+    "sha256": "10345d0f300b53dd69547ef9a128ed5531c9dedd8f177d014d7276af37be713b",
+    "kind": "web",
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/internal_resources/4009/earth_over_barren_lunar_horizon.jpeg",
+    "credit": "NASA",
+    "gain": 1.05
+  },
+  {
+    "id": "surface",
+    "path": "surface.jpg",
+    "sha256": "4e3c076c1089e2b1d7f9c0245baad5631a018b741350d4e132010da439ae34cd",
+    "kind": "web",
+    "url": "https://sdo.gsfc.nasa.gov/assets/img/latest/latest_2048_0171.jpg",
+    "credit": "NASA / SDO",
+    "gain": 1.28,
+    "mask": "disc",
+    "circle": [
+      0.5,
+      0.5,
+      0.39
+    ]
+  }
+]
