@@ -5,7 +5,7 @@ description: "B4 và B5 của ca MGV. Chuyển lời sang Neon Medium, xuất gi
 
 # B4–B5 · Dựng và giao đúng tệp
 
-Mở https://antigravity.google.com/remote, chọn máy và dự án đã lưu theo 03, dùng **Neon Medium**. Mỗi mã việc một hội thoại riêng, lưu liên kết và tên dự án ngay. Nếu đã tồn tại, tiếp tục đúng hội thoại. Đọc trọn 11. Tách hai tin A và B, tuyệt đối không gửi cùng lúc. Kiểm mã commit MGV 5.0 và S theo 03. Dùng đúng workspace 11.0, không gọi skill toàn máy cũ.
+Mở https://antigravity.google.com/remote, chọn Remote Agents và dự án đám mây đã lưu theo 03, dùng **Neon Medium**. Mỗi mã việc một hội thoại riêng, lưu liên kết và tên dự án ngay. Nếu đã tồn tại, tiếp tục đúng hội thoại. Đọc trọn 11. Tách hai tin A và B, tuyệt đối không gửi cùng lúc. Kiểm mã commit MGV 5.0 và S theo 03. Dùng đúng workspace 11.0, không gọi skill toàn máy cũ.
 
 ### Lệnh A · Dừng tại danh sách ảnh
 

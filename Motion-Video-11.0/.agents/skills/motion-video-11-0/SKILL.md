@@ -5,6 +5,9 @@ description: Dựng video dọc từ kịch bản tiếng Việt và tư liệu 
 
 # Motion Video 11.0 cho MGV 5.0
 
+Ưu tiên WEB.md cho Antigravity Web, dùng Remote Agents do Google lưu trữ. Không yêu cầu máy cá nhân.
+
+
 Đọc [MGV5.md](MGV5.md) trước. Quy trình Muse hai lệnh thay mọi hướng dẫn tạo ảnh cục bộ. Tuyến xuất dùng press99.
 
 Đọc trước [quy tắc ưu tiên 11.0](director10/12-11.md).

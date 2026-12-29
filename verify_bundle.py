@@ -5,7 +5,7 @@ import argparse, json, hashlib, shutil, tempfile, os
 ROOT=Path(__file__).resolve().parent
 RENDER='Motion-Video-11.0'
 ENTRY=RENDER+'/.agents/skills/motion-video-11-0/'
-META={'README.md','AGENTS.md','SKILL.md','VERSION.txt'}
+META={'WEB.md','README.md','AGENTS.md','SKILL.md','VERSION.txt'}
 def digest(p):
     with p.open('rb') as f:
         h=hashlib.sha256()

@@ -1,5 +1,8 @@
 # MGV 5.0 cho Antigravity Remote
 
+Ưu tiên WEB.md cho Antigravity Web, dùng Remote Agents do Google lưu trữ. Không yêu cầu máy cá nhân.
+
+
 Áp dụng trước tài liệu Motion Video độc lập. Đọc director10/11-GPU-101.md và 12-11.md. Chỉ Muse sinh ảnh và xử lý đăng. Giữ ảnh nhận qua Drive, không đưa dữ liệu dự án vào repo. Dùng Python 3.12, gọi script từ thư mục dự án bằng đường dẫn tới scripts trong skill.
 
 ## Lệnh A
@@ -19,7 +22,7 @@ Mở workspace bộ dựng trên đúng máy Remote. Máy điều khiển không
 - Gửi một lệnh cho một lô lời. Máy chủ nạp một lần, lần sau chỉ làm lại dòng thay đổi lời, thẻ, seed hoặc take. Trong lúc chờ có thể soạn ý hình và tìm nguồn. Chỉ khóa mốc sau khi có cues. Khi lệnh voice.py xác nhận lại toàn bộ tệp khớp, dùng lại cả căn lời và biên bản nghe. Đổi lời, thẻ, mã hoặc sửa mốc thì xác minh lại. Không gọi lại lệnh khi mất kết nối, kiểm tra tiến trình, log và WAV trước. Chỉ đọc phần log mới, không hỏi trạng thái từng giây.
 - Giữ nguyên thư mục khi duyệt và xuất. press99 dùng lại khung preview đã xác minh khi nội dung, ảnh, font, mã dựng và phiên bản trình duyệt khớp. Tự thử NVENC rồi chuyển x264 khi cần. Khi đổi lịch hoặc chuyển máy phải kiểm tra lại bản cài và tệp dự án.
 
-## Cài và kiểm tra trên máy Remote
+## Tham khảo cho môi trường Windows riêng
 
 Thực hiện trong thư mục skill motion-video-11-0 trên máy dựng đã kết nối. Máy đã có runtime thì giữ nguyên. Trên máy mới, cài Git, Python 3.12, FFmpeg, Chrome và phụ thuộc VoiceStudio backend trong cùng môi trường Python với bộ dựng. Sau khi xem điều kiện sử dụng Fish Audio, chạy lệnh cài riêng nếu cần. Lệnh tải backend đã khóa phiên bản, audio.cpp CPU Windows x64 nếu thiếu và Q2_K. Hỗ trợ dùng sẵn bản audio.cpp CUDA tương thích. Chọn thư mục ghi được trên SSD qua MV11_FISH_HOME. Không tải GGUF qua Drive.
 

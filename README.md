@@ -10,6 +10,8 @@ Muse điều phối từ kịch bản đến Drive và TikTok. Antigravity Remot
 | MGV 2.0 | Motion Video 8.1 | [Mở bản 2.0](https://github.com/kiencasaumkt-blip/MGV-for-MUSE/tree/v2.0) | [ZIP 2.0](https://github.com/kiencasaumkt-blip/MGV-for-MUSE/releases/download/v2.0/MGV-2.0.zip) |
 | MGV 1.0 | Makemotionvideo 5.0.1 | [Mở bản gốc](https://github.com/kiencasaumkt-blip/MGV-for-MUSE/tree/v1.0) | [ZIP 1.0](https://github.com/kiencasaumkt-blip/MGV-for-MUSE/archive/refs/tags/v1.0.zip) |
 
+**[Bắt đầu trên Antigravity Remote Web](WEB.md)** · Chạy trong dự án đám mây của Google.
+
 ## Cài bằng một tin nhắn
 
 > Cài MGV 5.0 từ https://github.com/kiencasaumkt-blip/MGV-for-MUSE/tree/v5.0
@@ -47,7 +49,7 @@ Bộ cài kiểm tra dữ liệu trước khi sao chép. Thư mục đích đã 
 
 Nguồn và giấy phép thư viện đi kèm bộ dựng. Việc công khai kho không cấp thêm quyền sử dụng tài sản của bên thứ ba. Kiểm tra bảng giá hiện hành và quyền dùng tư liệu cho từng ca.
 
-## Cài và kiểm tra trên máy Remote
+## Tham khảo cho môi trường Windows riêng
 
 Thực hiện trong thư mục skill motion-video-11-0 trên máy dựng đã kết nối. Máy đã có runtime thì giữ nguyên. Trên máy mới, cài Git, Python 3.12, FFmpeg, Chrome và phụ thuộc VoiceStudio backend trong cùng môi trường Python với bộ dựng. Sau khi xem điều kiện sử dụng Fish Audio, chạy lệnh cài riêng nếu cần. Lệnh tải backend đã khóa phiên bản, audio.cpp CPU Windows x64 nếu thiếu và Q2_K. Hỗ trợ dùng sẵn bản audio.cpp CUDA tương thích. Chọn thư mục ghi được trên SSD qua MV11_FISH_HOME. Không tải GGUF qua Drive.
 

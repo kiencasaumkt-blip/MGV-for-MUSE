@@ -5,6 +5,9 @@ description: Cài MGV từ GitHub, điều phối Muse làm video bằng Motion 
 
 # MGV 5.0 · Điểm vào cho Muse
 
+Ưu tiên WEB.md cho Antigravity Web, dùng Remote Agents do Google lưu trữ. Không yêu cầu máy cá nhân.
+
+
 Nguồn https://github.com/kiencasaumkt-blip/MGV-for-MUSE/tree/v5.0. Khóa SHA của thẻ v5.0 khi cài 5.0. Dùng cùng SHA cho Muse và máy dựng. Không đổi phiên bản giữa ca. Giữ bản cài cũ và dữ liệu riêng. Bộ dựng mới là Motion Video 11.0, chỉ mở trên Antigravity Remote.
 
 1. Đọc README.md. Xác định URL gốc và commit của kho người dùng đã chỉ định. Tải đúng các tệp liệt kê trong muse/index.json từ cùng commit, đọc 00_README và 00_van-hanh trước. Nếu có shell, có thể dùng Git để lấy kho. Khi chỉ có trình duyệt, đọc từng tệp raw, lưu hướng dẫn vào tính năng skill hoặc workspace riêng có sẵn. Không tải kho media vào ngữ cảnh chat. Không ghi dữ liệu ca vào GitHub.
