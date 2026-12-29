@@ -12,7 +12,8 @@ Nếu đã gắn repo thì dùng bản checkout đúng commit v5.0, bỏ bước
     python3 verify_bundle.py
     export S="$PWD/Motion-Video-11.0/.agents/skills/motion-video-11-0"
     export MV11_FISH_HOME="$HOME/.cache/MGV/Fish3"
-    bash "$S/scripts/cloud5.sh" --install
+    export MV11_FETCH_WINDOW=390 MV11_WINDOW=480
+    bash "$S/scripts/cloud5.sh" --install   # lặp lại khi có mã 75
     source "$MV11_FISH_HOME/activate.sh"
     python "$S/scripts/remote5.py" --test-voice
 
@@ -26,3 +27,6 @@ Nếu lệnh cài kết thúc sớm, xem fetch.log trong MV11_FISH_HOME và tr�
 Để kiểm tra kết xuất mà không phải thu lại, thay WAV bằng đường dẫn audio/voice.wav từ bài kiểm tra một câu, chọn tên MP4 chưa tồn tại. Lệnh sau dùng đúng mã vẽ của press99, font, phụ đề và âm thanh, xuất 30 khung thử. Không dùng làm phim giao khách.
 
     python "$S/scripts/cloud_video5.py" WAV check5.mp4
+
+### Cửa sổ lệnh 600 giây
+Trong môi trường có giới hạn 600 giây, chạy các bước riêng. Khi thấy RESUME_DOWNLOAD hoặc RESUME_SETUP và mã 75, chạy lại lệnh cài cùng biến môi trường, không chuyển sang thử giọng cho tới khi cài xong. Khi RESUME_VOICE, gọi lại voice.py ở cùng thư mục công việc. Khi mở shell mới cần xuất lại MV11_WINDOW=480. Bộ dựng ước lượng thời gian câu kế theo các câu đã hoàn tất, kết thúc lô trước giới hạn nếu cần. Một câu quá dài vẫn có thể vượt thời gian. Không hủy lệnh còn chạy. Chỉ đặt hai biến bằng 0 khi phiên cho phép một lệnh dài. Khi giám sát, ghi log vào tệp trong dự án, không chuyển stdout qua tee của phiên khác.

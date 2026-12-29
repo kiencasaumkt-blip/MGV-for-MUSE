@@ -7,14 +7,27 @@
       "tts": "Bạn nghe thấy gì không?",
       "stress": "nghe",
       "emotion": "challenge",
-      "acting99": "Hỏi bất ngờ, lên nhẹ cuối câu"
+      "acting99": "Hỏi bất ngờ, lên nhẹ cuối câu",
+      "fish11": [
+        [
+          0,
+          "curious"
+        ]
+      ]
     },
     {
       "id": "b",
       "tts": "Đó là tiếng đồng hồ.",
       "stress": "đồng hồ",
       "emotion": "delight",
-      "acting99": "Mỉm cười khi bật mí"
+      "acting99": "Mỉm cười khi bật mí",
+      "fish11": [
+        [
+          0,
+          "smiling"
+        ]
+      ]
     }
-  ]
+  ],
+  "source11": "Bạn nghe thấy gì không? Đó là tiếng đồng hồ."
 }

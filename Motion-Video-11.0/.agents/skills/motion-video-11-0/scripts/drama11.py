@@ -109,7 +109,11 @@ def _run(batch,py,env):
     except OSError:pass
     time.sleep(1)
    else:raise TimeoutError('Drama 3 server')
-   for j,p in zip(batch,json.loads((folder/'requests.json').read_text('utf8'))):
+   began=time.monotonic();budget=int(os.getenv('MV11_WINDOW','0'))
+   for i,(j,p) in enumerate(zip(batch,json.loads((folder/'requests.json').read_text('utf8')))):
+    if i and budget>0 and (time.monotonic()-began)*(1+1/i)>budget:
+     print('RESUME_VOICE',len(batch)-i,'remaining. Run voice.py in the same folder.',flush=True)
+     sys.exit(75)
     t=time.time()
     req=url.Request(base+'audio/speech',json.dumps(p).encode(),{'Content-Type':'application/json'})
     try:

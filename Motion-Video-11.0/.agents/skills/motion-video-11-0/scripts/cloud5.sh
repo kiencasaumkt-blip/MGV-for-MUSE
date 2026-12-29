@@ -55,12 +55,18 @@ if [[ ! -x "$R/audiocpp_server" ]]; then
  fi
 fi
 "$R/audiocpp_server" --list-devices --json
-if ! wait "$fetch_pid"; then
+if wait "$fetch_pid"; then :; else
+ status=$?
  fetch_pid=""
  tail -10 "$R/fetch.log"
- exit 1
+ exit "$status"
 fi
 fetch_pid=""
+if [[ "${MV11_FETCH_WINDOW:-0}" != 0 && ! -e "$R/complete-weights5" ]]; then
+ touch "$R/complete-weights5"
+ echo 'RESUME_SETUP: weights fetched. Repeat --install in this project to finish.'
+ exit 75
+fi
 python "$S/scripts/setup_fish5.py" --install
 python - <<'PY'
 from playwright.sync_api import sync_playwright

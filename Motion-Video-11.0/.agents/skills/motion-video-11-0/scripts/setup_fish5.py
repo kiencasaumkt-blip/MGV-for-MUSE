@@ -16,7 +16,7 @@ def main():
    repo=P(d)/'source'
    def git(*args):sp.run(['git','-C',str(repo),*args],check=True)
    repo.mkdir();git('init','-q');git('remote','add','origin','https://github.com/debpalash/VoiceStudio.git')
-   git('fetch','--depth=1','--filter=blob:none','origin',REV)
+   git('fetch','--depth=1','origin',REV)
    git('checkout','FETCH_HEAD','--','backend','LICENSE')
    vs.mkdir()
    for f in ('backend','LICENSE'):shutil.move(str(repo/f),str(vs/f))
@@ -36,3 +36,4 @@ def main():
   hf_hub_download('Jmica/Drama-3-GGUF',filename=MODEL.name,revision=GGUF_REV,local_dir=str(ROOT))
  sp.run([sys.executable,'-B',str(P(__file__).with_name('remote5.py')),'--hash'],check=True)
 if __name__=='__main__':main()
+

@@ -36,8 +36,12 @@ def main():
     if hashlib.sha256(out.read(min(BLOCK,SIZE-int(a)))).hexdigest()!=h:del done[a]
    missing=[i for i in range(0,SIZE,BLOCK) if str(i) not in done]
    if shutil.disk_usage(ROOT).free<len(missing)*BLOCK+2*1024**3:raise OSError('Insufficient disk for Q2_K')
+   limit=int(os.getenv('MV11_FETCH_WINDOW','0'));began=time.monotonic()
    with ThreadPoolExecutor(4) as pool:
     for j in range(0,len(missing),12):
+     if j and limit and time.monotonic()-began>=limit:
+      print('RESUME_DOWNLOAD',len(done),flush=True)
+      raise SystemExit(75)
      for result in as_completed([pool.submit(fetch,i) for i in missing[j:j+12]]):
       i,data=result.result()
       out.seek(i);out.write(data);out.flush()
